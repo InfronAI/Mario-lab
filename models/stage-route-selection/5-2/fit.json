@@ -1,0 +1,211 @@
+{
+  "stage": "5-2",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 500,
+  "cadence": 5,
+  "source_sha256": "e6db7b0e779105d5ee5944556605c8510163886cd5dedd1e5365dac2b53a4d9c",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 3193
+    },
+    {
+      "delay": 11,
+      "reason": "flag_get",
+      "max_x": 3193
+    },
+    {
+      "delay": 22,
+      "reason": "flag_get",
+      "max_x": 3193
+    },
+    {
+      "delay": 33,
+      "reason": "decision_limit",
+      "max_x": 260
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 740
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 956
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 740
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 956
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0
+      ],
+      "model_sha256": "b8ebc57c5a79274cc17839352127880df3279ef9600e78b469c5a79c28b9882a",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 3193
+        },
+        {
+          "delay": 11,
+          "reason": "decision_limit",
+          "max_x": 707
+        },
+        {
+          "delay": 22,
+          "reason": "decision_limit",
+          "max_x": 707
+        },
+        {
+          "delay": 33,
+          "reason": "decision_limit",
+          "max_x": 260
+        },
+        {
+          "delay": 51,
+          "reason": "decision_limit",
+          "max_x": 707
+        },
+        {
+          "delay": 73,
+          "reason": "decision_limit",
+          "max_x": 707
+        },
+        {
+          "delay": 117,
+          "reason": "decision_limit",
+          "max_x": 707
+        },
+        {
+          "delay": 161,
+          "reason": "decision_limit",
+          "max_x": 707
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11
+      ],
+      "model_sha256": "ea180a5e0e18bbbf2328bedcf32ab9500efe4e4621fa02c7e2e4c87ee9a9ba89",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 692
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 3193
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 3193
+        },
+        {
+          "delay": 33,
+          "reason": "decision_limit",
+          "max_x": 260
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 740
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 956
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 740
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 956
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11,
+        22
+      ],
+      "model_sha256": "4dd35a9b553f4e88de1c5bbd8eb0236e46136370453a8b3d9efd72e388d07e4b",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 692
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 3193
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 3193
+        },
+        {
+          "delay": 33,
+          "reason": "decision_limit",
+          "max_x": 260
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 740
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 956
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 740
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 956
+        }
+      ]
+    }
+  ],
+  "routes": [],
+  "model_sha256": null
+}

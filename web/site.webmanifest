@@ -1,0 +1,9 @@
+{
+  "name": "Mario Lab · 模拟控制台",
+  "short_name": "Mario Lab",
+  "start_url": "/",
+  "icons": [
+    { "src": "/mario-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/mario-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

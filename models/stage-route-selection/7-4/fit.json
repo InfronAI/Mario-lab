@@ -1,0 +1,211 @@
+{
+  "stage": "7-4",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 640,
+  "cadence": 5,
+  "source_sha256": "09aa0150a825c0b044f8dc602d20d3ca4dbbe5c798792b1be517973352a9b3ab",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 3278
+    },
+    {
+      "delay": 11,
+      "reason": "flag_get",
+      "max_x": 3274
+    },
+    {
+      "delay": 22,
+      "reason": "death",
+      "max_x": 3190
+    },
+    {
+      "delay": 33,
+      "reason": "death",
+      "max_x": 3199
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 2851
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 3187
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 2851
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 3199
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0
+      ],
+      "model_sha256": "b8244f6a60b8b042fc935d5b7f7a7f100f62b244e93aea782cfbd59c8286d4e5",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 3278
+        },
+        {
+          "delay": 11,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 22,
+          "reason": "death",
+          "max_x": 2854
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 3199
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 3199
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 3199
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 3199
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11
+      ],
+      "model_sha256": "d018994710efd7ee109d1c767e28c8da501b4654c2afb2d234a401fff9c26dcf",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 2854
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 3274
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 3274
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 3202
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 2857
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11,
+        22
+      ],
+      "model_sha256": "5c05112dbe08d7058346fd913e4722356c09829bc5cc6609ba7da4fc7d833a1e",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 2854
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 3274
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 3274
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 3202
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 2851
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 2857
+        }
+      ]
+    }
+  ],
+  "routes": [],
+  "model_sha256": null
+}

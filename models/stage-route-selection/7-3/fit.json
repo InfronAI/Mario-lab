@@ -1,0 +1,161 @@
+{
+  "stage": "7-3",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 500,
+  "cadence": 5,
+  "source_sha256": "87a2059f42f2a231403ffefb0fc3bbd9a0126dcdebc55c9775b5b2dd3392f523",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 3593
+    },
+    {
+      "delay": 11,
+      "reason": "flag_get",
+      "max_x": 3593
+    },
+    {
+      "delay": 22,
+      "reason": "death",
+      "max_x": 1696
+    },
+    {
+      "delay": 33,
+      "reason": "death",
+      "max_x": 587
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 1481
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 1121
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 587
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 1481
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0
+      ],
+      "model_sha256": "4a2bca92eb8dd831fa7526dca13a56d2f85c11949798915a7ab941646c35b1ee",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 3593
+        },
+        {
+          "delay": 11,
+          "reason": "death",
+          "max_x": 1336
+        },
+        {
+          "delay": 22,
+          "reason": "death",
+          "max_x": 1696
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 587
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 2535
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1121
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 587
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 1361
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11
+      ],
+      "model_sha256": "fd536bf76798566820ec621ed3e659ca305792d01d11a621584ae61411c1a854",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 1335
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 3593
+        },
+        {
+          "delay": 22,
+          "reason": "death",
+          "max_x": 1335
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 587
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 1335
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1121
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 587
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 1335
+        }
+      ]
+    }
+  ],
+  "routes": [],
+  "model_sha256": null
+}

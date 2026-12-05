@@ -1,0 +1,477 @@
+{
+  "stage": "8-4",
+  "cadence": 5,
+  "limit": 800,
+  "castle_sha256": "900f6f2934783371e2958ef9555eeecf2c3aa4dc655bcd877592707794bfc721",
+  "base_policy_sha256": "2d9b5d7cb59c36f479cbd6acb0f3e9ba059817a6a79aaebba4c189518916a682",
+  "budget_per_room": 1600,
+  "search_seed": 0,
+  "match": {
+    "back": 5,
+    "ahead": 6,
+    "step_cost": 0.8,
+    "switch_cost": 0.5
+  },
+  "routes_sha256": "b9577ba9d27399a9684ab8d040a4d02a149fe00ceae309af483a2b8fb1b0740a",
+  "weights_sha256": "67797b3bd0cddf8f285384d86ebadc4f038ee1d68336894807ec5451d62514c9",
+  "detector_device": "cpu",
+  "player_fallback": "rgb-template+palette+yolo",
+  "player_enemy_check": "sprite-overlap",
+  "geometry_version": 1,
+  "geometry_sha256": "b4c284904d24237a4559721af2698614544c41b933886a0cb245c63d73715f17",
+  "training": [
+    {
+      "delay": 0,
+      "expanded": {
+        "0": 40,
+        "1": 1319,
+        "2": 45,
+        "3": 58,
+        "4": 25
+      },
+      "branches": 20410,
+      "cleared": true,
+      "section": 4,
+      "x": 4819,
+      "decisions": 516,
+      "transitions": [
+        {
+          "decision": 109,
+          "room": 1,
+          "x": 1848
+        },
+        {
+          "decision": 218,
+          "room": 2,
+          "x": 3128
+        },
+        {
+          "decision": 289,
+          "room": 3,
+          "x": 56
+        },
+        {
+          "decision": 455,
+          "room": 4,
+          "x": 4152
+        }
+      ]
+    },
+    {
+      "delay": 11,
+      "expanded": {
+        "0": 57,
+        "1": 668,
+        "2": 51,
+        "3": 38,
+        "4": 388
+      },
+      "branches": 13118,
+      "cleared": true,
+      "section": 4,
+      "x": 4827,
+      "decisions": 537,
+      "transitions": [
+        {
+          "decision": 115,
+          "room": 1,
+          "x": 1848
+        },
+        {
+          "decision": 226,
+          "room": 2,
+          "x": 3128
+        },
+        {
+          "decision": 297,
+          "room": 3,
+          "x": 56
+        },
+        {
+          "decision": 475,
+          "room": 4,
+          "x": 4152
+        }
+      ]
+    },
+    {
+      "delay": 22,
+      "expanded": {
+        "0": 40,
+        "1": 1319,
+        "2": 45,
+        "3": 58,
+        "4": 763
+      },
+      "branches": 24838,
+      "cleared": true,
+      "section": 4,
+      "x": 4821,
+      "transitions": [
+        {
+          "decision": 109,
+          "room": 1,
+          "x": 1848
+        },
+        {
+          "decision": 218,
+          "room": 2,
+          "x": 3128
+        },
+        {
+          "decision": 289,
+          "room": 3,
+          "x": 56
+        },
+        {
+          "decision": 455,
+          "room": 4,
+          "x": 4152
+        }
+      ],
+      "decisions": 516
+    },
+    {
+      "delay": 33,
+      "expanded": {
+        "0": 57,
+        "1": 668,
+        "2": 91,
+        "3": 62,
+        "4": 213
+      },
+      "branches": 12685,
+      "cleared": true,
+      "section": 4,
+      "x": 4824,
+      "transitions": [
+        {
+          "decision": 115,
+          "room": 1,
+          "x": 1848
+        },
+        {
+          "decision": 226,
+          "room": 2,
+          "x": 3128
+        },
+        {
+          "decision": 297,
+          "room": 3,
+          "x": 56
+        },
+        {
+          "decision": 468,
+          "room": 4,
+          "x": 4152
+        }
+      ],
+      "decisions": 523
+    }
+  ],
+  "results": [
+    {
+      "delay": 0,
+      "training": true,
+      "baseline": {
+        "log": "castle-baseline-delay0.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 480,
+        "checked_images": 98
+      },
+      "castle": {
+        "log": "castle-route-delay0.jsonl",
+        "reason": "flag_get",
+        "max_x": 4819,
+        "transitions": [
+          {
+            "decision": 109,
+            "room": 1,
+            "x": 1848
+          },
+          {
+            "decision": 218,
+            "room": 2,
+            "x": 3128
+          },
+          {
+            "decision": 289,
+            "room": 3,
+            "x": 56
+          },
+          {
+            "decision": 455,
+            "room": 4,
+            "x": 4152
+          }
+        ],
+        "flag_get": true,
+        "frames": 2578,
+        "checked_images": 517
+      }
+    },
+    {
+      "delay": 11,
+      "training": true,
+      "baseline": {
+        "log": "castle-baseline-delay11.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 491,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay11.jsonl",
+        "reason": "flag_get",
+        "max_x": 4827,
+        "transitions": [
+          {
+            "decision": 115,
+            "room": 1,
+            "x": 1848
+          },
+          {
+            "decision": 226,
+            "room": 2,
+            "x": 3128
+          },
+          {
+            "decision": 297,
+            "room": 3,
+            "x": 56
+          },
+          {
+            "decision": 475,
+            "room": 4,
+            "x": 4152
+          }
+        ],
+        "flag_get": true,
+        "frames": 2695,
+        "checked_images": 539
+      }
+    },
+    {
+      "delay": 22,
+      "training": true,
+      "baseline": {
+        "log": "castle-baseline-delay22.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 502,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay22.jsonl",
+        "reason": "flag_get",
+        "max_x": 4821,
+        "transitions": [
+          {
+            "decision": 109,
+            "room": 1,
+            "x": 1848
+          },
+          {
+            "decision": 218,
+            "room": 2,
+            "x": 3128
+          },
+          {
+            "decision": 289,
+            "room": 3,
+            "x": 56
+          },
+          {
+            "decision": 455,
+            "room": 4,
+            "x": 4152
+          }
+        ],
+        "flag_get": true,
+        "frames": 2600,
+        "checked_images": 518
+      }
+    },
+    {
+      "delay": 33,
+      "training": true,
+      "baseline": {
+        "log": "castle-baseline-delay33.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 513,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay33.jsonl",
+        "reason": "flag_get",
+        "max_x": 4824,
+        "transitions": [
+          {
+            "decision": 115,
+            "room": 1,
+            "x": 1848
+          },
+          {
+            "decision": 226,
+            "room": 2,
+            "x": 3128
+          },
+          {
+            "decision": 297,
+            "room": 3,
+            "x": 56
+          },
+          {
+            "decision": 468,
+            "room": 4,
+            "x": 4152
+          }
+        ],
+        "flag_get": true,
+        "frames": 2647,
+        "checked_images": 525
+      }
+    },
+    {
+      "delay": 37,
+      "training": false,
+      "baseline": {
+        "log": "castle-baseline-delay37.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 517,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay37.jsonl",
+        "reason": "death",
+        "max_x": 1302,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 580,
+        "checked_images": 111
+      }
+    },
+    {
+      "delay": 79,
+      "training": false,
+      "baseline": {
+        "log": "castle-baseline-delay79.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 559,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay79.jsonl",
+        "reason": "death",
+        "max_x": 1302,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 622,
+        "checked_images": 111
+      }
+    },
+    {
+      "delay": 101,
+      "training": false,
+      "baseline": {
+        "log": "castle-baseline-delay101.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 581,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay101.jsonl",
+        "reason": "death",
+        "max_x": 1302,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 644,
+        "checked_images": 111
+      }
+    },
+    {
+      "delay": 137,
+      "training": false,
+      "baseline": {
+        "log": "castle-baseline-delay137.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 617,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay137.jsonl",
+        "reason": "death",
+        "max_x": 1302,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 680,
+        "checked_images": 111
+      }
+    },
+    {
+      "delay": 193,
+      "training": false,
+      "baseline": {
+        "log": "castle-baseline-delay193.jsonl",
+        "reason": "mario_missing",
+        "max_x": 1188,
+        "transitions": [],
+        "flag_get": false,
+        "frames": 673,
+        "checked_images": 99
+      },
+      "castle": {
+        "log": "castle-route-delay193.jsonl",
+        "reason": "death",
+        "max_x": 4339,
+        "transitions": [
+          {
+            "decision": 115,
+            "room": 1,
+            "x": 1848
+          },
+          {
+            "decision": 226,
+            "room": 2,
+            "x": 3128
+          },
+          {
+            "decision": 297,
+            "room": 3,
+            "x": 56
+          },
+          {
+            "decision": 475,
+            "room": 4,
+            "x": 4152
+          }
+        ],
+        "flag_get": false,
+        "frames": 2708,
+        "checked_images": 505
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+-r env.txt
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.3.203
+opencv-python==4.12.0.88
+laya==0.5.12
+transformers==5.26.0
+vegaml==0.20.8

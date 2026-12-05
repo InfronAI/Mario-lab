@@ -1,0 +1,708 @@
+{
+  "stage": "5-1",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 500,
+  "cadence": 5,
+  "source_sha256": "15fe30499f65cff5ab64fe73a05f911d4be447c202c2812670037a10b93930b1",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 3177
+    },
+    {
+      "delay": 11,
+      "reason": "death",
+      "max_x": 809
+    },
+    {
+      "delay": 22,
+      "reason": "decision_limit",
+      "max_x": 2708
+    },
+    {
+      "delay": 33,
+      "reason": "decision_limit",
+      "max_x": 2708
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 1355
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 1355
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 1355
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 809
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0,
+        22,
+        33
+      ],
+      "model_sha256": "097be4247839cc5381aa2bad2407c5f032f638cad69c282a198d48f46fa86b56",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 3177
+        },
+        {
+          "delay": 11,
+          "reason": "death",
+          "max_x": 809
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 3177
+        },
+        {
+          "delay": 33,
+          "reason": "flag_get",
+          "max_x": 3177
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 1355
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1355
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 1355
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 809
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "delay": 0,
+      "expanded": {
+        "0": 18
+      },
+      "branches": 107,
+      "cleared": true,
+      "section": 0,
+      "x": 3177,
+      "actions": [
+        [
+          "right_run_jump",
+          6
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          10
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          10
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          8
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "right_run",
+          5
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          9
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          9
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          16
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          3
+        ]
+      ],
+      "decisions": 258,
+      "ending": "flag_get",
+      "transitions": []
+    },
+    {
+      "delay": 22,
+      "actions": [
+        [
+          "right_run_jump",
+          6
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          10
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          10
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          8
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "right_run",
+          5
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          9
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          9
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          16
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          3
+        ]
+      ],
+      "x": 3177,
+      "cleared": true,
+      "section": 0,
+      "decisions": 258,
+      "ending": "flag_get",
+      "transferred_from_delay": 0,
+      "branches": 0,
+      "transitions": []
+    },
+    {
+      "delay": 33,
+      "actions": [
+        [
+          "right_run_jump",
+          6
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          10
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          10
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          8
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "right_run",
+          5
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          9
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right",
+          2
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          9
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          16
+        ],
+        [
+          "right_run",
+          7
+        ],
+        [
+          "right_run_jump",
+          3
+        ]
+      ],
+      "x": 3177,
+      "cleared": true,
+      "section": 0,
+      "decisions": 258,
+      "ending": "flag_get",
+      "transferred_from_delay": 0,
+      "branches": 0,
+      "transitions": []
+    }
+  ],
+  "model_sha256": "097be4247839cc5381aa2bad2407c5f032f638cad69c282a198d48f46fa86b56"
+}

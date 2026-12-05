@@ -1,0 +1,941 @@
+{
+  "heldout": [
+    37,
+    101,
+    149
+  ],
+  "stages": {
+    "1-2": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 4519,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 4375,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "5b4ae2af75f58c013949c63a6230d0dda14b41d2328b45d06219d932a8abd3ea",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-1-2-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1260,
+          "checked_images": 253
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-1-2-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1255,
+          "checked_images": 251
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-1-2-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 180,
+          "frames": 98,
+          "checked_images": 15
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-1-2-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 137,
+          "frames": 162,
+          "checked_images": 15
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-1-2-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 113,
+          "frames": 202,
+          "checked_images": 13
+        }
+      ]
+    },
+    "1-3": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 2409,
+          "cleared": true,
+          "x": 2425,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 2577,
+          "cleared": true,
+          "x": 2425,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "d0726d7d8f598ec29656c0c68df4f12477b1cf3f98b7748a2b356cab052423fb",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-1-3-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2425,
+          "frames": 894,
+          "checked_images": 180
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-1-3-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2425,
+          "frames": 953,
+          "checked_images": 191
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-1-3-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 1488,
+          "frames": 639,
+          "checked_images": 123
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-1-3-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 1241,
+          "frames": 644,
+          "checked_images": 111
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-1-3-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 1241,
+          "frames": 692,
+          "checked_images": 111
+        }
+      ]
+    },
+    "2-2": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 6081,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 5874,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "585d25fd988d8e871020d89015556120e24481c4d39726f70e6878006bf53c9f",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-2-2-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1930,
+          "checked_images": 387
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-2-2-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1879,
+          "checked_images": 376
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-2-2-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 287,
+          "frames": 192,
+          "checked_images": 33
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-2-2-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 1243,
+          "frames": 822,
+          "checked_images": 147
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-2-2-delay149.jsonl",
+          "reason": "decision_limit",
+          "flag_get": false,
+          "max_x": 2995,
+          "frames": 3349,
+          "checked_images": 642
+        }
+      ]
+    },
+    "3-3": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 2353,
+          "cleared": true,
+          "x": 2409,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 2353,
+          "cleared": true,
+          "x": 2409,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "a65028d99e86ac2cb64f5dc9ca188909f482c76b94b187d33230d9e9a89bc668",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-3-3-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2409,
+          "frames": 862,
+          "checked_images": 174
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-3-3-delay11.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 585,
+          "frames": 207,
+          "checked_images": 42
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-3-3-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 585,
+          "frames": 233,
+          "checked_images": 42
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-3-3-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 585,
+          "frames": 297,
+          "checked_images": 42
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-3-3-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 585,
+          "frames": 345,
+          "checked_images": 42
+        }
+      ]
+    },
+    "4-2": {
+      "method": "beam-focused",
+      "width": 10,
+      "limit": 560,
+      "search_seed": 4,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 3313,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 7777,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "ee4d5feac1ed03657f15d3022f54bd60022b14cc32f9c4f48c8a565688c5d409",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-4-2-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1699,
+          "checked_images": 341
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-4-2-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1339,
+          "checked_images": 268
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-4-2-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 285,
+          "frames": 151,
+          "checked_images": 25
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-4-2-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 285,
+          "frames": 215,
+          "checked_images": 25
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-4-2-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 285,
+          "frames": 263,
+          "checked_images": 25
+        }
+      ],
+      "first_beam_search": [
+        {
+          "delay": 0,
+          "branches": 9927,
+          "cleared": false,
+          "x": 2867,
+          "ending": "search_horizon"
+        },
+        {
+          "delay": 11,
+          "branches": 15300,
+          "cleared": false,
+          "x": 2891,
+          "ending": "search_horizon"
+        }
+      ]
+    },
+    "4-3": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 3286,
+          "cleared": true,
+          "x": 2345,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 0,
+          "cleared": true,
+          "x": 2345,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "53ba33074d7c21ffc94a86cd9c41d6c3a182665ed7223279cbfd4c555c2e70f6",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-4-3-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2345,
+          "frames": 851,
+          "checked_images": 172
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-4-3-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2345,
+          "frames": 862,
+          "checked_images": 173
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-4-3-delay37.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2345,
+          "frames": 888,
+          "checked_images": 173
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-4-3-delay101.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2345,
+          "frames": 952,
+          "checked_images": 173
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-4-3-delay149.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2345,
+          "frames": 1000,
+          "checked_images": 173
+        }
+      ]
+    },
+    "4-4": {
+      "method": "beam-focused",
+      "width": 10,
+      "limit": 560,
+      "search_seed": 4,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 1144,
+          "cleared": true,
+          "x": 2771,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 1234,
+          "cleared": true,
+          "x": 2773,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "c508f4ac53e886bf83757e193695cbe182a2cb4ce63b3858b8c779c3b7a5402e",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-4-4-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2771,
+          "frames": 1119,
+          "checked_images": 225
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-4-4-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2773,
+          "frames": 1145,
+          "checked_images": 229
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-4-4-delay37.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2771,
+          "frames": 1156,
+          "checked_images": 226
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-4-4-delay101.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2773,
+          "frames": 1235,
+          "checked_images": 229
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-4-4-delay149.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2773,
+          "frames": 1283,
+          "checked_images": 229
+        }
+      ],
+      "first_beam_search": [
+        {
+          "delay": 0,
+          "branches": 13329,
+          "cleared": false,
+          "x": 2053,
+          "ending": "search_horizon"
+        },
+        {
+          "delay": 11,
+          "branches": 13329,
+          "cleared": false,
+          "x": 2058,
+          "ending": "search_horizon"
+        }
+      ]
+    },
+    "5-3": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 2458,
+          "cleared": true,
+          "x": 2425,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 1309,
+          "cleared": false,
+          "x": 1257,
+          "ending": "search_horizon"
+        }
+      ],
+      "model_sha256": "cbcd204281f0a4cefd3a049a6c25b681d3e7794bec09142f676c192e808e878e",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-5-3-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2425,
+          "frames": 920,
+          "checked_images": 185
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-5-3-delay11.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 1558,
+          "frames": 602,
+          "checked_images": 121
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-5-3-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 2001,
+          "frames": 806,
+          "checked_images": 156
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-5-3-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 84,
+          "frames": 130,
+          "checked_images": 8
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-5-3-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 276,
+          "frames": 242,
+          "checked_images": 21
+        }
+      ]
+    },
+    "6-3": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 2962,
+          "cleared": true,
+          "x": 2665,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 0,
+          "cleared": true,
+          "x": 2665,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "35c88d23b42c5f610d1b6d213fbbc557a25efaea3a40f318d536989424235bb0",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-6-3-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2665,
+          "frames": 1014,
+          "checked_images": 204
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-6-3-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 2665,
+          "frames": 1025,
+          "checked_images": 205
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-6-3-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 1769,
+          "frames": 736,
+          "checked_images": 142
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-6-3-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 923,
+          "frames": 452,
+          "checked_images": 73
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-6-3-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 2020,
+          "frames": 1003,
+          "checked_images": 173
+        }
+      ]
+    },
+    "7-2": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 6010,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 5889,
+          "cleared": true,
+          "x": 3161,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "719e65ce86661ee87aa5bbcbf5fb66971441be86a20024b9a6d4568b8e2cf9f2",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-7-2-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1904,
+          "checked_images": 382
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-7-2-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3161,
+          "frames": 1891,
+          "checked_images": 378
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-7-2-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 287,
+          "frames": 192,
+          "checked_images": 33
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-7-2-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 489,
+          "frames": 378,
+          "checked_images": 58
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-7-2-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 522,
+          "frames": 438,
+          "checked_images": 60
+        }
+      ]
+    },
+    "7-4": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 3187,
+          "cleared": true,
+          "x": 3278,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 3097,
+          "cleared": true,
+          "x": 3274,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "09aa0150a825c0b044f8dc602d20d3ca4dbbe5c798792b1be517973352a9b3ab",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-7-4-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3278,
+          "frames": 2449,
+          "checked_images": 491
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-7-4-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 3274,
+          "frames": 2445,
+          "checked_images": 489
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-7-4-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 2851,
+          "frames": 2330,
+          "checked_images": 461
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-7-4-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 2851,
+          "frames": 2394,
+          "checked_images": 461
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-7-4-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 2857,
+          "frames": 2444,
+          "checked_images": 461
+        }
+      ]
+    },
+    "8-1": {
+      "method": "beam",
+      "width": 8,
+      "limit": 640,
+      "search_seed": 1,
+      "search": [
+        {
+          "delay": 0,
+          "branches": 1504,
+          "cleared": true,
+          "x": 6009,
+          "ending": "flag_get"
+        },
+        {
+          "delay": 11,
+          "branches": 1288,
+          "cleared": true,
+          "x": 6009,
+          "ending": "flag_get"
+        }
+      ],
+      "model_sha256": "cfc004bb4126bad8001fe440bbdc72c11e14eccf1d338a42e9d0d814858d2aec",
+      "episodes": [
+        {
+          "delay": 0,
+          "training": true,
+          "log": "route-8-1-delay0.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 6009,
+          "frames": 2452,
+          "checked_images": 492
+        },
+        {
+          "delay": 11,
+          "training": true,
+          "log": "route-8-1-delay11.jsonl",
+          "reason": "flag_get",
+          "flag_get": true,
+          "max_x": 6009,
+          "frames": 2369,
+          "checked_images": 474
+        },
+        {
+          "delay": 37,
+          "training": false,
+          "log": "route-8-1-delay37.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 486,
+          "frames": 200,
+          "checked_images": 35
+        },
+        {
+          "delay": 101,
+          "training": false,
+          "log": "route-8-1-delay101.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 180,
+          "frames": 162,
+          "checked_images": 15
+        },
+        {
+          "delay": 149,
+          "training": false,
+          "log": "route-8-1-delay149.jsonl",
+          "reason": "death",
+          "flag_get": false,
+          "max_x": 156,
+          "frames": 202,
+          "checked_images": 13
+        }
+      ]
+    }
+  }
+}

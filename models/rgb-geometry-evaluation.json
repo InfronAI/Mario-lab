@@ -1,0 +1,1457 @@
+{
+  "weights_sha256": "67797b3bd0cddf8f285384d86ebadc4f038ee1d68336894807ec5451d62514c9",
+  "policy_sha256": "2d9b5d7cb59c36f479cbd6acb0f3e9ba059817a6a79aaebba4c189518916a682",
+  "geometry_sha256": "b4c284904d24237a4559721af2698614544c41b933886a0cb245c63d73715f17",
+  "training_observations": {
+    "1-1": 512,
+    "1-2": 1000,
+    "1-3": 132,
+    "1-4": 344,
+    "2-1": 1000,
+    "2-2": 533,
+    "2-3": 157,
+    "2-4": 287,
+    "3-1": 517,
+    "3-2": 541,
+    "3-3": 66,
+    "3-4": 253,
+    "4-1": 608,
+    "4-2": 139,
+    "4-3": 80,
+    "4-4": 386,
+    "5-1": 235,
+    "5-2": 440,
+    "5-3": 132,
+    "5-4": 277,
+    "6-1": 586,
+    "6-2": 589,
+    "6-3": 138,
+    "6-4": 217,
+    "7-1": 431,
+    "7-2": 518,
+    "7-3": 297,
+    "7-4": 1000,
+    "8-1": 576,
+    "8-2": 361,
+    "8-3": 306,
+    "8-4": 192
+  },
+  "train_delays": [
+    0,
+    11
+  ],
+  "delays": [
+    37,
+    101
+  ],
+  "stages": {
+    "1-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-1-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1680,
+          "flag_get": false,
+          "frames": 760,
+          "checked_images": 147
+        },
+        "geometry": {
+          "log": "stage-rgb-1-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "flag_get",
+          "max_x": 3161,
+          "flag_get": true,
+          "frames": 1366,
+          "checked_images": 268
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-1-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1680,
+          "flag_get": false,
+          "frames": 824,
+          "checked_images": 147
+        },
+        "geometry": {
+          "log": "stage-rgb-1-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1957,
+          "flag_get": false,
+          "frames": 898,
+          "checked_images": 162
+        }
+      }
+    ],
+    "1-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-1-2.jsonl",
+          "delay": 37,
+          "reason": "decision_limit",
+          "max_x": 482,
+          "flag_get": false,
+          "frames": 2537,
+          "checked_images": 502
+        },
+        "geometry": {
+          "log": "stage-rgb-1-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 676,
+          "flag_get": false,
+          "frames": 334,
+          "checked_images": 62
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-1-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 150,
+          "flag_get": false,
+          "frames": 152,
+          "checked_images": 13
+        },
+        "geometry": {
+          "log": "stage-rgb-1-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 150,
+          "flag_get": false,
+          "frames": 152,
+          "checked_images": 13
+        }
+      }
+    ],
+    "1-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-1-3.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 602,
+          "flag_get": false,
+          "frames": 372,
+          "checked_images": 70
+        },
+        "geometry": {
+          "log": "stage-rgb-1-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 602,
+          "flag_get": false,
+          "frames": 372,
+          "checked_images": 70
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-1-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 602,
+          "flag_get": false,
+          "frames": 436,
+          "checked_images": 70
+        },
+        "geometry": {
+          "log": "stage-rgb-1-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 602,
+          "flag_get": false,
+          "frames": 436,
+          "checked_images": 70
+        }
+      }
+    ],
+    "1-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-1-4.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 546,
+          "flag_get": false,
+          "frames": 237,
+          "checked_images": 43
+        },
+        "geometry": {
+          "log": "stage-rgb-1-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "flag_get",
+          "max_x": 2252,
+          "flag_get": true,
+          "frames": 871,
+          "checked_images": 169
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-1-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 546,
+          "flag_get": false,
+          "frames": 301,
+          "checked_images": 43
+        },
+        "geometry": {
+          "log": "stage-rgb-1-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1592,
+          "flag_get": false,
+          "frames": 672,
+          "checked_images": 117
+        }
+      }
+    ],
+    "2-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-2-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 454,
+          "flag_get": false,
+          "frames": 252,
+          "checked_images": 45
+        },
+        "geometry": {
+          "log": "stage-rgb-2-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 736,
+          "flag_get": false,
+          "frames": 402,
+          "checked_images": 75
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-2-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 454,
+          "flag_get": false,
+          "frames": 316,
+          "checked_images": 45
+        },
+        "geometry": {
+          "log": "stage-rgb-2-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 736,
+          "flag_get": false,
+          "frames": 466,
+          "checked_images": 75
+        }
+      }
+    ],
+    "2-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-2-2.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1238,
+          "flag_get": false,
+          "frames": 758,
+          "checked_images": 147
+        },
+        "geometry": {
+          "log": "stage-rgb-2-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1238,
+          "flag_get": false,
+          "frames": 758,
+          "checked_images": 147
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-2-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1262,
+          "flag_get": false,
+          "frames": 836,
+          "checked_images": 149
+        },
+        "geometry": {
+          "log": "stage-rgb-2-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1262,
+          "flag_get": false,
+          "frames": 836,
+          "checked_images": 149
+        }
+      }
+    ],
+    "2-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-2-3.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 824,
+          "flag_get": false,
+          "frames": 327,
+          "checked_images": 61
+        },
+        "geometry": {
+          "log": "stage-rgb-2-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 1332,
+          "flag_get": false,
+          "frames": 512,
+          "checked_images": 98
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-2-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 713,
+          "flag_get": false,
+          "frames": 354,
+          "checked_images": 53
+        },
+        "geometry": {
+          "log": "stage-rgb-2-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 713,
+          "flag_get": false,
+          "frames": 354,
+          "checked_images": 53
+        }
+      }
+    ],
+    "2-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-2-4.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 1359,
+          "flag_get": false,
+          "frames": 497,
+          "checked_images": 95
+        },
+        "geometry": {
+          "log": "stage-rgb-2-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1359,
+          "flag_get": false,
+          "frames": 498,
+          "checked_images": 95
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-2-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1359,
+          "flag_get": false,
+          "frames": 562,
+          "checked_images": 95
+        },
+        "geometry": {
+          "log": "stage-rgb-2-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1359,
+          "flag_get": false,
+          "frames": 562,
+          "checked_images": 95
+        }
+      }
+    ],
+    "3-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-3-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 607,
+          "flag_get": false,
+          "frames": 276,
+          "checked_images": 50
+        },
+        "geometry": {
+          "log": "stage-rgb-3-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 609,
+          "flag_get": false,
+          "frames": 272,
+          "checked_images": 49
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-3-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 607,
+          "flag_get": false,
+          "frames": 340,
+          "checked_images": 50
+        },
+        "geometry": {
+          "log": "stage-rgb-3-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 609,
+          "flag_get": false,
+          "frames": 336,
+          "checked_images": 49
+        }
+      }
+    ],
+    "3-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-3-2.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 2568,
+          "flag_get": false,
+          "frames": 1066,
+          "checked_images": 208
+        },
+        "geometry": {
+          "log": "stage-rgb-3-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1019,
+          "flag_get": false,
+          "frames": 392,
+          "checked_images": 73
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-3-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 2568,
+          "flag_get": false,
+          "frames": 1130,
+          "checked_images": 208
+        },
+        "geometry": {
+          "log": "stage-rgb-3-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1019,
+          "flag_get": false,
+          "frames": 456,
+          "checked_images": 73
+        }
+      }
+    ],
+    "3-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-3-3.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 448,
+          "flag_get": false,
+          "frames": 202,
+          "checked_images": 36
+        },
+        "geometry": {
+          "log": "stage-rgb-3-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 448,
+          "flag_get": false,
+          "frames": 202,
+          "checked_images": 36
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-3-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 448,
+          "flag_get": false,
+          "frames": 266,
+          "checked_images": 36
+        },
+        "geometry": {
+          "log": "stage-rgb-3-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 448,
+          "flag_get": false,
+          "frames": 266,
+          "checked_images": 36
+        }
+      }
+    ],
+    "3-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-3-4.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 408,
+          "flag_get": false,
+          "frames": 178,
+          "checked_images": 31
+        },
+        "geometry": {
+          "log": "stage-rgb-3-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1316,
+          "flag_get": false,
+          "frames": 597,
+          "checked_images": 114
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-3-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 414,
+          "flag_get": false,
+          "frames": 244,
+          "checked_images": 31
+        },
+        "geometry": {
+          "log": "stage-rgb-3-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1316,
+          "flag_get": false,
+          "frames": 661,
+          "checked_images": 114
+        }
+      }
+    ],
+    "4-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-4-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1859,
+          "flag_get": false,
+          "frames": 672,
+          "checked_images": 129
+        },
+        "geometry": {
+          "log": "stage-rgb-4-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "flag_get",
+          "max_x": 3593,
+          "flag_get": true,
+          "frames": 1533,
+          "checked_images": 302
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-4-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1859,
+          "flag_get": false,
+          "frames": 736,
+          "checked_images": 129
+        },
+        "geometry": {
+          "log": "stage-rgb-4-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "flag_get",
+          "max_x": 3593,
+          "flag_get": true,
+          "frames": 1597,
+          "checked_images": 302
+        }
+      }
+    ],
+    "4-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-4-2.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 269,
+          "flag_get": false,
+          "frames": 142,
+          "checked_images": 24
+        },
+        "geometry": {
+          "log": "stage-rgb-4-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 269,
+          "flag_get": false,
+          "frames": 142,
+          "checked_images": 24
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-4-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 269,
+          "flag_get": false,
+          "frames": 206,
+          "checked_images": 24
+        },
+        "geometry": {
+          "log": "stage-rgb-4-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 269,
+          "flag_get": false,
+          "frames": 206,
+          "checked_images": 24
+        }
+      }
+    ],
+    "4-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-4-3.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 257,
+          "flag_get": false,
+          "frames": 132,
+          "checked_images": 22
+        },
+        "geometry": {
+          "log": "stage-rgb-4-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 257,
+          "flag_get": false,
+          "frames": 132,
+          "checked_images": 22
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-4-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 257,
+          "flag_get": false,
+          "frames": 196,
+          "checked_images": 22
+        },
+        "geometry": {
+          "log": "stage-rgb-4-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 257,
+          "flag_get": false,
+          "frames": 196,
+          "checked_images": 22
+        }
+      }
+    ],
+    "4-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-4-4.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 132,
+          "flag_get": false,
+          "frames": 102,
+          "checked_images": 16
+        },
+        "geometry": {
+          "log": "stage-rgb-4-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 1427,
+          "flag_get": false,
+          "frames": 572,
+          "checked_images": 110
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-4-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 132,
+          "flag_get": false,
+          "frames": 166,
+          "checked_images": 16
+        },
+        "geometry": {
+          "log": "stage-rgb-4-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 1427,
+          "flag_get": false,
+          "frames": 636,
+          "checked_images": 110
+        }
+      }
+    ],
+    "5-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-5-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 275,
+          "flag_get": false,
+          "frames": 144,
+          "checked_images": 24
+        },
+        "geometry": {
+          "log": "stage-rgb-5-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 629,
+          "flag_get": false,
+          "frames": 262,
+          "checked_images": 47
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-5-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 275,
+          "flag_get": false,
+          "frames": 208,
+          "checked_images": 24
+        },
+        "geometry": {
+          "log": "stage-rgb-5-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 629,
+          "flag_get": false,
+          "frames": 326,
+          "checked_images": 47
+        }
+      }
+    ],
+    "5-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-5-2.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 995,
+          "flag_get": false,
+          "frames": 426,
+          "checked_images": 80
+        },
+        "geometry": {
+          "log": "stage-rgb-5-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 995,
+          "flag_get": false,
+          "frames": 420,
+          "checked_images": 79
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-5-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 995,
+          "flag_get": false,
+          "frames": 490,
+          "checked_images": 80
+        },
+        "geometry": {
+          "log": "stage-rgb-5-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 995,
+          "flag_get": false,
+          "frames": 484,
+          "checked_images": 79
+        }
+      }
+    ],
+    "5-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-5-3.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 126,
+          "flag_get": false,
+          "frames": 100,
+          "checked_images": 15
+        },
+        "geometry": {
+          "log": "stage-rgb-5-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 126,
+          "flag_get": false,
+          "frames": 100,
+          "checked_images": 15
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-5-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 448,
+          "flag_get": false,
+          "frames": 348,
+          "checked_images": 52
+        },
+        "geometry": {
+          "log": "stage-rgb-5-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 448,
+          "flag_get": false,
+          "frames": 348,
+          "checked_images": 52
+        }
+      }
+    ],
+    "5-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-5-4.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1111,
+          "flag_get": false,
+          "frames": 414,
+          "checked_images": 78
+        },
+        "geometry": {
+          "log": "stage-rgb-5-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1111,
+          "flag_get": false,
+          "frames": 414,
+          "checked_images": 78
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-5-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1111,
+          "flag_get": false,
+          "frames": 478,
+          "checked_images": 78
+        },
+        "geometry": {
+          "log": "stage-rgb-5-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 751,
+          "flag_get": false,
+          "frames": 358,
+          "checked_images": 54
+        }
+      }
+    ],
+    "6-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-6-1.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 2802,
+          "flag_get": false,
+          "frames": 1492,
+          "checked_images": 294
+        },
+        "geometry": {
+          "log": "stage-rgb-6-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 2804,
+          "flag_get": false,
+          "frames": 1450,
+          "checked_images": 285
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-6-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 2802,
+          "flag_get": false,
+          "frames": 1556,
+          "checked_images": 294
+        },
+        "geometry": {
+          "log": "stage-rgb-6-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 2804,
+          "flag_get": false,
+          "frames": 1514,
+          "checked_images": 285
+        }
+      }
+    ],
+    "6-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-6-2.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1858,
+          "flag_get": false,
+          "frames": 1224,
+          "checked_images": 240
+        },
+        "geometry": {
+          "log": "stage-rgb-6-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1854,
+          "flag_get": false,
+          "frames": 1224,
+          "checked_images": 240
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-6-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1858,
+          "flag_get": false,
+          "frames": 1288,
+          "checked_images": 240
+        },
+        "geometry": {
+          "log": "stage-rgb-6-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1854,
+          "flag_get": false,
+          "frames": 1288,
+          "checked_images": 240
+        }
+      }
+    ],
+    "6-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-6-3.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 462,
+          "flag_get": false,
+          "frames": 197,
+          "checked_images": 35
+        },
+        "geometry": {
+          "log": "stage-rgb-6-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 567,
+          "flag_get": false,
+          "frames": 227,
+          "checked_images": 41
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-6-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 462,
+          "flag_get": false,
+          "frames": 261,
+          "checked_images": 35
+        },
+        "geometry": {
+          "log": "stage-rgb-6-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 567,
+          "flag_get": false,
+          "frames": 291,
+          "checked_images": 41
+        }
+      }
+    ],
+    "6-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-6-4.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 520,
+          "flag_get": false,
+          "frames": 217,
+          "checked_images": 39
+        },
+        "geometry": {
+          "log": "stage-rgb-6-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1331,
+          "flag_get": false,
+          "frames": 515,
+          "checked_images": 98
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-6-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 520,
+          "flag_get": false,
+          "frames": 281,
+          "checked_images": 39
+        },
+        "geometry": {
+          "log": "stage-rgb-6-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1331,
+          "flag_get": false,
+          "frames": 579,
+          "checked_images": 98
+        }
+      }
+    ],
+    "7-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-7-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1216,
+          "flag_get": false,
+          "frames": 554,
+          "checked_images": 106
+        },
+        "geometry": {
+          "log": "stage-rgb-7-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 263,
+          "flag_get": false,
+          "frames": 140,
+          "checked_images": 23
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-7-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 524,
+          "flag_get": false,
+          "frames": 324,
+          "checked_images": 47
+        },
+        "geometry": {
+          "log": "stage-rgb-7-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 269,
+          "flag_get": false,
+          "frames": 206,
+          "checked_images": 23
+        }
+      }
+    ],
+    "7-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-7-2.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 486,
+          "flag_get": false,
+          "frames": 324,
+          "checked_images": 60
+        },
+        "geometry": {
+          "log": "stage-rgb-7-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 486,
+          "flag_get": false,
+          "frames": 324,
+          "checked_images": 60
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-7-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 483,
+          "flag_get": false,
+          "frames": 386,
+          "checked_images": 59
+        },
+        "geometry": {
+          "log": "stage-rgb-7-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 483,
+          "flag_get": false,
+          "frames": 386,
+          "checked_images": 59
+        }
+      }
+    ],
+    "7-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-7-3.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 914,
+          "flag_get": false,
+          "frames": 357,
+          "checked_images": 67
+        },
+        "geometry": {
+          "log": "stage-rgb-7-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 953,
+          "flag_get": false,
+          "frames": 370,
+          "checked_images": 69
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-7-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 713,
+          "flag_get": false,
+          "frames": 354,
+          "checked_images": 53
+        },
+        "geometry": {
+          "log": "stage-rgb-7-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 713,
+          "flag_get": false,
+          "frames": 354,
+          "checked_images": 53
+        }
+      }
+    ],
+    "7-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-7-4.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 2345,
+          "flag_get": false,
+          "frames": 2237,
+          "checked_images": 443
+        },
+        "geometry": {
+          "log": "stage-rgb-7-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "decision_limit",
+          "max_x": 2351,
+          "flag_get": false,
+          "frames": 2537,
+          "checked_images": 502
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-7-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 2345,
+          "flag_get": false,
+          "frames": 2301,
+          "checked_images": 443
+        },
+        "geometry": {
+          "log": "stage-rgb-7-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "decision_limit",
+          "max_x": 2351,
+          "flag_get": false,
+          "frames": 2601,
+          "checked_images": 502
+        }
+      }
+    ],
+    "8-1": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-8-1.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 210,
+          "flag_get": false,
+          "frames": 108,
+          "checked_images": 17
+        },
+        "geometry": {
+          "log": "stage-rgb-8-1-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 210,
+          "flag_get": false,
+          "frames": 108,
+          "checked_images": 17
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-8-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 180,
+          "flag_get": false,
+          "frames": 162,
+          "checked_images": 15
+        },
+        "geometry": {
+          "log": "stage-rgb-8-1-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 180,
+          "flag_get": false,
+          "frames": 162,
+          "checked_images": 15
+        }
+      }
+    ],
+    "8-2": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-8-2.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1722,
+          "flag_get": false,
+          "frames": 838,
+          "checked_images": 163
+        },
+        "geometry": {
+          "log": "stage-rgb-8-2-delay37.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 1725,
+          "flag_get": false,
+          "frames": 834,
+          "checked_images": 162
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-8-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1126,
+          "flag_get": false,
+          "frames": 614,
+          "checked_images": 105
+        },
+        "geometry": {
+          "log": "stage-rgb-8-2-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1126,
+          "flag_get": false,
+          "frames": 614,
+          "checked_images": 105
+        }
+      }
+    ],
+    "8-3": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-8-3.jsonl",
+          "delay": 37,
+          "reason": "death",
+          "max_x": 434,
+          "flag_get": false,
+          "frames": 820,
+          "checked_images": 159
+        },
+        "geometry": {
+          "log": "stage-rgb-8-3-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 2006,
+          "flag_get": false,
+          "frames": 827,
+          "checked_images": 161
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-8-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 434,
+          "flag_get": false,
+          "frames": 884,
+          "checked_images": 159
+        },
+        "geometry": {
+          "log": "stage-rgb-8-3-delay101.jsonl",
+          "delay": 101,
+          "reason": "death",
+          "max_x": 1873,
+          "flag_get": false,
+          "frames": 815,
+          "checked_images": 145
+        }
+      }
+    ],
+    "8-4": [
+      {
+        "delay": 37,
+        "baseline": {
+          "log": "stage-vision-8-4.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 135,
+          "flag_get": false,
+          "frames": 87,
+          "checked_images": 13
+        },
+        "geometry": {
+          "log": "stage-rgb-8-4-delay37.jsonl",
+          "delay": 37,
+          "reason": "mario_missing",
+          "max_x": 1188,
+          "flag_get": false,
+          "frames": 517,
+          "checked_images": 99
+        }
+      },
+      {
+        "delay": 101,
+        "baseline": {
+          "log": "stage-vision-8-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 135,
+          "flag_get": false,
+          "frames": 151,
+          "checked_images": 13
+        },
+        "geometry": {
+          "log": "stage-rgb-8-4-delay101.jsonl",
+          "delay": 101,
+          "reason": "mario_missing",
+          "max_x": 1188,
+          "flag_get": false,
+          "frames": 581,
+          "checked_images": 99
+        }
+      }
+    ]
+  }
+}

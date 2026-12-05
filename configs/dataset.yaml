@@ -1,0 +1,5 @@
+# Set path to the absolute root of your annotated dataset.
+path: /absolute/path/to/mario-dataset
+train: images/train
+val: images/val
+names: [mario, enemy, pipe, block, ground, flag]

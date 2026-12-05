@@ -1,0 +1,62 @@
+{
+  "stage": "8-2",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 500,
+  "cadence": 5,
+  "source_sha256": "d520119ca88a765226676688aec728fc8bb9d74d6c45613f6cd01319dd3bcf49",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 3449
+    },
+    {
+      "delay": 11,
+      "reason": "death",
+      "max_x": 2796
+    },
+    {
+      "delay": 22,
+      "reason": "death",
+      "max_x": 1544
+    },
+    {
+      "delay": 33,
+      "reason": "death",
+      "max_x": 2794
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 1646
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 1667
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 1120
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 2906
+    }
+  ],
+  "trials": [],
+  "routes": [],
+  "model_sha256": null
+}

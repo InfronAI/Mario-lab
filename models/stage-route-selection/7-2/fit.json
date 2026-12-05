@@ -1,0 +1,161 @@
+{
+  "stage": "7-2",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 640,
+  "cadence": 5,
+  "source_sha256": "719e65ce86661ee87aa5bbcbf5fb66971441be86a20024b9a6d4568b8e2cf9f2",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 3161
+    },
+    {
+      "delay": 11,
+      "reason": "flag_get",
+      "max_x": 3161
+    },
+    {
+      "delay": 22,
+      "reason": "death",
+      "max_x": 1122
+    },
+    {
+      "delay": 33,
+      "reason": "death",
+      "max_x": 292
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 779
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 1314
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 1261
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 1179
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0
+      ],
+      "model_sha256": "af4460949c8c64d12411f6afa55fe8d36aac3075a46142dd7395be766b5a01bb",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 3161
+        },
+        {
+          "delay": 11,
+          "reason": "death",
+          "max_x": 777
+        },
+        {
+          "delay": 22,
+          "reason": "decision_limit",
+          "max_x": 658
+        },
+        {
+          "delay": 33,
+          "reason": "decision_limit",
+          "max_x": 516
+        },
+        {
+          "delay": 51,
+          "reason": "decision_limit",
+          "max_x": 162
+        },
+        {
+          "delay": 73,
+          "reason": "decision_limit",
+          "max_x": 658
+        },
+        {
+          "delay": 117,
+          "reason": "decision_limit",
+          "max_x": 658
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 501
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11
+      ],
+      "model_sha256": "e895159178ebf23c94131551c1c1f4e49cb84d6b2e5955b2597dacb16fdfa63c",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 778
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 3161
+        },
+        {
+          "delay": 22,
+          "reason": "death",
+          "max_x": 763
+        },
+        {
+          "delay": 33,
+          "reason": "decision_limit",
+          "max_x": 162
+        },
+        {
+          "delay": 51,
+          "reason": "decision_limit",
+          "max_x": 162
+        },
+        {
+          "delay": 73,
+          "reason": "decision_limit",
+          "max_x": 162
+        },
+        {
+          "delay": 117,
+          "reason": "decision_limit",
+          "max_x": 162
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 680
+        }
+      ]
+    }
+  ],
+  "routes": [],
+  "model_sha256": null
+}

@@ -1,0 +1,2456 @@
+{
+  "weights_sha256": "67797b3bd0cddf8f285384d86ebadc4f038ee1d68336894807ec5451d62514c9",
+  "manifest_sha256": "6f117d2c7a184df32f746e49498e6cbe55bc14169c8f992c6548c76a4617c63d",
+  "policy_sha256": "2d9b5d7cb59c36f479cbd6acb0f3e9ba059817a6a79aaebba4c189518916a682",
+  "confidence": 0.35,
+  "iou": 0.5,
+  "stages": {
+    "1-1": {
+      "train_images": 73,
+      "val_images": 31,
+      "training_episodes": 36,
+      "train_flag_episodes": 8,
+      "ram_evaluations": 2,
+      "ram_clears": 2,
+      "detection": {
+        "truth": 239,
+        "predicted": 233,
+        "matched": 184
+      },
+      "precision": 0.7896995708154506,
+      "recall": 0.7698744769874477,
+      "vision": {
+        "log": "stage-vision-1-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1680,
+        "flag_get": false,
+        "frames": 760,
+        "checked_images": 147
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 3161,
+          "peak_step": 255,
+          "frames": 1315,
+          "reason": "flag_get",
+          "log": "stage-ram-1-1-37.jsonl"
+        },
+        {
+          "delay": 79,
+          "max_x": 3161,
+          "peak_step": 255,
+          "frames": 1357,
+          "reason": "flag_get",
+          "log": "stage-ram-1-1-79.jsonl"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "1-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 176,
+        "predicted": 243,
+        "matched": 123
+      },
+      "precision": 0.5061728395061729,
+      "recall": 0.6988636363636364,
+      "vision": {
+        "log": "stage-vision-1-2.jsonl",
+        "delay": 37,
+        "reason": "decision_limit",
+        "max_x": 482,
+        "flag_get": false,
+        "frames": 2537,
+        "checked_images": 502
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 22,
+        "cruise_jump": false,
+        "depth": 100
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 980,
+          "peak_step": 91,
+          "frames": 2537,
+          "reason": "decision_limit"
+        },
+        {
+          "delay": 79,
+          "max_x": 156,
+          "peak_step": 10,
+          "frames": 132,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "1-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 70,
+        "predicted": 48,
+        "matched": 36
+      },
+      "precision": 0.75,
+      "recall": 0.5142857142857142,
+      "vision": {
+        "log": "stage-vision-1-3.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 602,
+        "flag_get": false,
+        "frames": 372,
+        "checked_images": 70
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 0,
+            "params": {
+              "mode": "periodic",
+              "period": 12,
+              "hold": 9,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 593,
+          "peak_step": 65,
+          "frames": 367,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 593,
+          "peak_step": 65,
+          "frames": 409,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "1-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 70,
+      "train_flag_episodes": 21,
+      "ram_evaluations": 2,
+      "ram_clears": 1,
+      "detection": {
+        "truth": 111,
+        "predicted": 151,
+        "matched": 79
+      },
+      "precision": 0.5231788079470199,
+      "recall": 0.7117117117117117,
+      "vision": {
+        "log": "stage-vision-1-4.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 546,
+        "flag_get": false,
+        "frames": 237,
+        "checked_images": 43
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 58,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 151,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2229,
+          "peak_step": 163,
+          "frames": 854,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 2261,
+          "peak_step": 165,
+          "frames": 938,
+          "reason": "flag_get",
+          "log": "stage-ram-1-4-79.jsonl"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "2-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 144,
+        "predicted": 136,
+        "matched": 111
+      },
+      "precision": 0.8161764705882353,
+      "recall": 0.7708333333333334,
+      "vision": {
+        "log": "stage-vision-2-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 454,
+        "flag_get": false,
+        "frames": 252,
+        "checked_images": 45
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 58,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 128,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 3028,
+          "peak_step": 256,
+          "frames": 2537,
+          "reason": "decision_limit"
+        },
+        {
+          "delay": 79,
+          "max_x": 451,
+          "peak_step": 44,
+          "frames": 300,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "2-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 202,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 87,
+        "predicted": 80,
+        "matched": 63
+      },
+      "precision": 0.7875,
+      "recall": 0.7241379310344828,
+      "vision": {
+        "log": "stage-vision-2-2.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1238,
+        "flag_get": false,
+        "frames": 758,
+        "checked_images": 147
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 9,
+        "hold": 6,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 148,
+            "params": {
+              "mode": "periodic",
+              "period": 7,
+              "hold": 5,
+              "offset": 3,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1238,
+          "peak_step": 144,
+          "frames": 758,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1245,
+          "peak_step": 144,
+          "frames": 804,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "2-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 69,
+        "predicted": 40,
+        "matched": 17
+      },
+      "precision": 0.425,
+      "recall": 0.2463768115942029,
+      "vision": {
+        "log": "stage-vision-2-3.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 824,
+        "flag_get": false,
+        "frames": 327,
+        "checked_images": 61
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 22,
+        "cruise_jump": true,
+        "depth": 100
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1332,
+          "peak_step": 94,
+          "frames": 512,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 1331,
+          "peak_step": 92,
+          "frames": 544,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "2-4": {
+      "train_images": 48,
+      "val_images": 15,
+      "training_episodes": 172,
+      "train_flag_episodes": 6,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 115,
+        "predicted": 131,
+        "matched": 70
+      },
+      "precision": 0.5343511450381679,
+      "recall": 0.6086956521739131,
+      "vision": {
+        "log": "stage-vision-2-4.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 1359,
+        "flag_get": false,
+        "frames": 497,
+        "checked_images": 95
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 58,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 82,
+            "params": {
+              "mode": "periodic",
+              "period": 9,
+              "hold": 6,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 100,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 58,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1359,
+          "peak_step": 91,
+          "frames": 498,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1498,
+          "peak_step": 105,
+          "frames": 606,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "3-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 104,
+        "predicted": 103,
+        "matched": 76
+      },
+      "precision": 0.7378640776699029,
+      "recall": 0.7307692307692307,
+      "vision": {
+        "log": "stage-vision-3-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 607,
+        "flag_get": false,
+        "frames": 276,
+        "checked_images": 50
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 71,
+            "params": {
+              "mode": "periodic",
+              "period": 9,
+              "hold": 6,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 124,
+            "params": {
+              "mode": "periodic",
+              "period": 5,
+              "hold": 1,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1635,
+          "peak_step": 176,
+          "frames": 1214,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1635,
+          "peak_step": 176,
+          "frames": 2106,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "3-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 21,
+      "ram_evaluations": 2,
+      "ram_clears": 2,
+      "detection": {
+        "truth": 77,
+        "predicted": 86,
+        "matched": 47
+      },
+      "precision": 0.5465116279069767,
+      "recall": 0.6103896103896104,
+      "vision": {
+        "log": "stage-vision-3-2.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 2568,
+        "flag_get": false,
+        "frames": 1066,
+        "checked_images": 208
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 76,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 86,
+            "params": {
+              "mode": "periodic",
+              "period": 6,
+              "hold": 3,
+              "offset": 2,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 111,
+            "params": {
+              "mode": "periodic",
+              "period": 5,
+              "hold": 1,
+              "offset": 0,
+              "lead": 76,
+              "cruise_jump": true,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 156,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 3337,
+          "peak_step": 272,
+          "frames": 1398,
+          "reason": "flag_get",
+          "log": "stage-ram-3-2-37.jsonl"
+        },
+        {
+          "delay": 79,
+          "max_x": 3337,
+          "peak_step": 272,
+          "frames": 1440,
+          "reason": "flag_get",
+          "log": "stage-ram-3-2-79.jsonl"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "3-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 67,
+        "predicted": 57,
+        "matched": 41
+      },
+      "precision": 0.7192982456140351,
+      "recall": 0.6119402985074627,
+      "vision": {
+        "log": "stage-vision-3-3.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 448,
+        "flag_get": false,
+        "frames": 202,
+        "checked_images": 36
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 3,
+            "params": {
+              "mode": "periodic",
+              "period": 9,
+              "hold": 6,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 448,
+          "peak_step": 32,
+          "frames": 202,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 448,
+          "peak_step": 32,
+          "frames": 244,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "3-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 139,
+        "predicted": 182,
+        "matched": 122
+      },
+      "precision": 0.6703296703296703,
+      "recall": 0.8776978417266187,
+      "vision": {
+        "log": "stage-vision-3-4.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 408,
+        "flag_get": false,
+        "frames": 178,
+        "checked_images": 31
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 82,
+            "params": {
+              "mode": "periodic",
+              "period": 8,
+              "hold": 4,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 119,
+            "params": {
+              "mode": "periodic",
+              "period": 6,
+              "hold": 3,
+              "offset": 2,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1428,
+          "peak_step": 125,
+          "frames": 677,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 1428,
+          "peak_step": 125,
+          "frames": 719,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "4-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 104,
+      "train_flag_episodes": 6,
+      "ram_evaluations": 2,
+      "ram_clears": 2,
+      "detection": {
+        "truth": 82,
+        "predicted": 79,
+        "matched": 55
+      },
+      "precision": 0.6962025316455697,
+      "recall": 0.6707317073170732,
+      "vision": {
+        "log": "stage-vision-4-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1859,
+        "flag_get": false,
+        "frames": 672,
+        "checked_images": 129
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 22,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 155,
+            "params": {
+              "mode": "periodic",
+              "period": 12,
+              "hold": 9,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": true,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 193,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 3593,
+          "peak_step": 303,
+          "frames": 1555,
+          "reason": "flag_get",
+          "log": "stage-ram-4-1-37.jsonl"
+        },
+        {
+          "delay": 79,
+          "max_x": 3593,
+          "peak_step": 303,
+          "frames": 1597,
+          "reason": "flag_get",
+          "log": "stage-ram-4-1-79.jsonl"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "4-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 95,
+        "predicted": 143,
+        "matched": 71
+      },
+      "precision": 0.4965034965034965,
+      "recall": 0.7473684210526316,
+      "vision": {
+        "log": "stage-vision-4-2.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 269,
+        "flag_get": false,
+        "frames": 142,
+        "checked_images": 24
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 38,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 16,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 21,
+            "params": {
+              "mode": "periodic",
+              "period": 8,
+              "hold": 4,
+              "offset": 0,
+              "lead": 38,
+              "cruise_jump": true,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 269,
+          "peak_step": 20,
+          "frames": 142,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 269,
+          "peak_step": 20,
+          "frames": 184,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "4-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 67,
+        "predicted": 61,
+        "matched": 55
+      },
+      "precision": 0.9016393442622951,
+      "recall": 0.8208955223880597,
+      "vision": {
+        "log": "stage-vision-4-3.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 257,
+        "flag_get": false,
+        "frames": 132,
+        "checked_images": 22
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 13,
+        "hold": 9,
+        "offset": 7,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 23,
+            "params": {
+              "mode": "periodic",
+              "period": 6,
+              "hold": 3,
+              "offset": 2,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 572,
+          "peak_step": 39,
+          "frames": 237,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 572,
+          "peak_step": 39,
+          "frames": 279,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "4-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 119,
+        "predicted": 208,
+        "matched": 107
+      },
+      "precision": 0.5144230769230769,
+      "recall": 0.8991596638655462,
+      "vision": {
+        "log": "stage-vision-4-4.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 132,
+        "flag_get": false,
+        "frames": 102,
+        "checked_images": 16
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 58,
+        "cruise_jump": false,
+        "depth": 100
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2086,
+          "peak_step": 166,
+          "frames": 1002,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 2086,
+          "peak_step": 166,
+          "frames": 1044,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "5-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 74,
+        "predicted": 61,
+        "matched": 46
+      },
+      "precision": 0.7540983606557377,
+      "recall": 0.6216216216216216,
+      "vision": {
+        "log": "stage-vision-5-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 275,
+        "flag_get": false,
+        "frames": 144,
+        "checked_images": 24
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 22,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 47,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1355,
+          "peak_step": 93,
+          "frames": 504,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1355,
+          "peak_step": 93,
+          "frames": 546,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "5-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 123,
+        "predicted": 138,
+        "matched": 104
+      },
+      "precision": 0.7536231884057971,
+      "recall": 0.8455284552845529,
+      "vision": {
+        "log": "stage-vision-5-2.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 995,
+        "flag_get": false,
+        "frames": 426,
+        "checked_images": 80
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 76,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 68,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 100,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 164,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 995,
+          "peak_step": 76,
+          "frames": 420,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 3013,
+          "peak_step": 219,
+          "frames": 1179,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "5-3": {
+      "train_images": 48,
+      "val_images": 15,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 81,
+        "predicted": 44,
+        "matched": 34
+      },
+      "precision": 0.7727272727272727,
+      "recall": 0.41975308641975306,
+      "vision": {
+        "log": "stage-vision-5-3.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 126,
+        "flag_get": false,
+        "frames": 100,
+        "checked_images": 15
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 0,
+            "params": {
+              "mode": "periodic",
+              "period": 12,
+              "hold": 9,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 126,
+          "peak_step": 12,
+          "frames": 100,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 593,
+          "peak_step": 65,
+          "frames": 409,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "5-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 120,
+        "predicted": 129,
+        "matched": 64
+      },
+      "precision": 0.49612403100775193,
+      "recall": 0.5333333333333333,
+      "vision": {
+        "log": "stage-vision-5-4.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1111,
+        "flag_get": false,
+        "frames": 414,
+        "checked_images": 78
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 58,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 90,
+            "params": {
+              "mode": "periodic",
+              "period": 6,
+              "hold": 3,
+              "offset": 2,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 99,
+            "params": {
+              "mode": "periodic",
+              "period": 13,
+              "hold": 9,
+              "offset": 7,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 125,
+            "params": {
+              "mode": "periodic",
+              "period": 11,
+              "hold": 8,
+              "offset": 5,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1828,
+          "peak_step": 141,
+          "frames": 747,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 745,
+          "peak_step": 50,
+          "frames": 334,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "6-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 104,
+      "train_flag_episodes": 12,
+      "ram_evaluations": 2,
+      "ram_clears": 2,
+      "detection": {
+        "truth": 113,
+        "predicted": 95,
+        "matched": 72
+      },
+      "precision": 0.7578947368421053,
+      "recall": 0.6371681415929203,
+      "vision": {
+        "log": "stage-vision-6-1.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 2802,
+        "flag_get": false,
+        "frames": 1492,
+        "checked_images": 294
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 13,
+        "hold": 9,
+        "offset": 7,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 125,
+            "params": {
+              "mode": "periodic",
+              "period": 5,
+              "hold": 1,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 173,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2969,
+          "peak_step": 292,
+          "frames": 1499,
+          "reason": "flag_get",
+          "log": "stage-ram-6-1-37.jsonl"
+        },
+        {
+          "delay": 79,
+          "max_x": 2969,
+          "peak_step": 292,
+          "frames": 1541,
+          "reason": "flag_get",
+          "log": "stage-ram-6-1-79.jsonl"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "6-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 138,
+        "predicted": 145,
+        "matched": 103
+      },
+      "precision": 0.7103448275862069,
+      "recall": 0.7463768115942029,
+      "vision": {
+        "log": "stage-vision-6-2.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1858,
+        "flag_get": false,
+        "frames": 1224,
+        "checked_images": 240
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 11,
+        "hold": 8,
+        "offset": 5,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 90,
+            "params": {
+              "mode": "periodic",
+              "period": 9,
+              "hold": 6,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 139,
+            "params": {
+              "mode": "periodic",
+              "period": 11,
+              "hold": 8,
+              "offset": 5,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 207,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 76,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2793,
+          "peak_step": 302,
+          "frames": 1552,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 2793,
+          "peak_step": 302,
+          "frames": 1594,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "6-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 59,
+        "predicted": 48,
+        "matched": 38
+      },
+      "precision": 0.7916666666666666,
+      "recall": 0.6440677966101694,
+      "vision": {
+        "log": "stage-vision-6-3.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 462,
+        "flag_get": false,
+        "frames": 197,
+        "checked_images": 35
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 23,
+            "params": {
+              "mode": "periodic",
+              "period": 13,
+              "hold": 9,
+              "offset": 7,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 41,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 905,
+          "peak_step": 68,
+          "frames": 382,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 905,
+          "peak_step": 68,
+          "frames": 424,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "6-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 141,
+        "predicted": 168,
+        "matched": 112
+      },
+      "precision": 0.6666666666666666,
+      "recall": 0.7943262411347518,
+      "vision": {
+        "log": "stage-vision-6-4.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 520,
+        "flag_get": false,
+        "frames": 217,
+        "checked_images": 39
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 38,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 53,
+            "params": {
+              "mode": "periodic",
+              "period": 12,
+              "hold": 9,
+              "offset": 0,
+              "lead": 38,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 68,
+            "params": {
+              "mode": "periodic",
+              "period": 7,
+              "hold": 5,
+              "offset": 3,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1331,
+          "peak_step": 94,
+          "frames": 515,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1331,
+          "peak_step": 94,
+          "frames": 557,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "7-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 16,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 97,
+        "predicted": 102,
+        "matched": 70
+      },
+      "precision": 0.6862745098039216,
+      "recall": 0.7216494845360825,
+      "vision": {
+        "log": "stage-vision-7-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1216,
+        "flag_get": false,
+        "frames": 554,
+        "checked_images": 106
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 58,
+        "cruise_jump": true,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 97,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 263,
+          "peak_step": 20,
+          "frames": 140,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 269,
+          "peak_step": 20,
+          "frames": 184,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "7-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 202,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 55,
+        "predicted": 53,
+        "matched": 35
+      },
+      "precision": 0.660377358490566,
+      "recall": 0.6363636363636364,
+      "vision": {
+        "log": "stage-vision-7-2.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 486,
+        "flag_get": false,
+        "frames": 324,
+        "checked_images": 60
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 9,
+        "hold": 6,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 133,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 146,
+            "params": {
+              "mode": "periodic",
+              "period": 7,
+              "hold": 5,
+              "offset": 3,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 179,
+            "params": {
+              "mode": "periodic",
+              "period": 8,
+              "hold": 4,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 189,
+            "params": {
+              "mode": "periodic",
+              "period": 12,
+              "hold": 9,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 486,
+          "peak_step": 57,
+          "frames": 324,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 486,
+          "peak_step": 57,
+          "frames": 366,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "7-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 81,
+        "predicted": 68,
+        "matched": 41
+      },
+      "precision": 0.6029411764705882,
+      "recall": 0.5061728395061729,
+      "vision": {
+        "log": "stage-vision-7-3.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 914,
+        "flag_get": false,
+        "frames": 357,
+        "checked_images": 67
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 9,
+        "hold": 6,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 64,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          },
+          {
+            "at": 73,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 58,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 101,
+            "params": {
+              "mode": "periodic",
+              "period": 12,
+              "hold": 9,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 953,
+          "peak_step": 66,
+          "frames": 370,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1075,
+          "peak_step": 74,
+          "frames": 464,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "7-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 115,
+        "predicted": 150,
+        "matched": 93
+      },
+      "precision": 0.62,
+      "recall": 0.808695652173913,
+      "vision": {
+        "log": "stage-vision-7-4.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 2345,
+        "flag_get": false,
+        "frames": 2237,
+        "checked_images": 443
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 11,
+        "hold": 8,
+        "offset": 5,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 14,
+            "params": {
+              "mode": "periodic",
+              "period": 8,
+              "hold": 4,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          },
+          {
+            "at": 274,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 58,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          },
+          {
+            "at": 350,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2351,
+          "peak_step": 494,
+          "frames": 2537,
+          "reason": "decision_limit"
+        },
+        {
+          "delay": 79,
+          "max_x": 2351,
+          "peak_step": 494,
+          "frames": 2579,
+          "reason": "decision_limit"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "8-1": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 86,
+        "predicted": 67,
+        "matched": 51
+      },
+      "precision": 0.7611940298507462,
+      "recall": 0.5930232558139535,
+      "vision": {
+        "log": "stage-vision-8-1.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 210,
+        "flag_get": false,
+        "frames": 108,
+        "checked_images": 17
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 66,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 58,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          },
+          {
+            "at": 187,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 38,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 257,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 58,
+              "cruise_jump": true,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 570,
+          "peak_step": 38,
+          "frames": 228,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 468,
+          "peak_step": 31,
+          "frames": 236,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "8-2": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 115,
+        "predicted": 105,
+        "matched": 78
+      },
+      "precision": 0.7428571428571429,
+      "recall": 0.6782608695652174,
+      "vision": {
+        "log": "stage-vision-8-2.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 1722,
+        "flag_get": false,
+        "frames": 838,
+        "checked_images": 163
+      },
+      "params": {
+        "mode": "periodic",
+        "period": 13,
+        "hold": 9,
+        "offset": 7,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 72,
+            "params": {
+              "mode": "periodic",
+              "period": 6,
+              "hold": 3,
+              "offset": 2,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 101,
+            "params": {
+              "mode": "periodic",
+              "period": 7,
+              "hold": 5,
+              "offset": 3,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 140,
+            "params": {
+              "mode": "rules",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2205,
+          "peak_step": 196,
+          "frames": 1022,
+          "reason": "death"
+        },
+        {
+          "delay": 79,
+          "max_x": 1935,
+          "peak_step": 166,
+          "frames": 912,
+          "reason": "death"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "8-3": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 172,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 69,
+        "predicted": 86,
+        "matched": 40
+      },
+      "precision": 0.46511627906976744,
+      "recall": 0.5797101449275363,
+      "vision": {
+        "log": "stage-vision-8-3.jsonl",
+        "delay": 37,
+        "reason": "death",
+        "max_x": 434,
+        "flag_get": false,
+        "frames": 820,
+        "checked_images": 159
+      },
+      "params": {
+        "mode": "reactive",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 76,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 64,
+            "params": {
+              "mode": "reactive",
+              "period": 9,
+              "hold": 5,
+              "offset": 0,
+              "lead": 22,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          },
+          {
+            "at": 133,
+            "params": {
+              "mode": "periodic",
+              "period": 5,
+              "hold": 1,
+              "offset": 0,
+              "lead": 76,
+              "cruise_jump": false,
+              "depth": 100,
+              "walk": true
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 2006,
+          "peak_step": 157,
+          "frames": 827,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 1137,
+          "peak_step": 75,
+          "frames": 459,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    },
+    "8-4": {
+      "train_images": 48,
+      "val_images": 16,
+      "training_episodes": 202,
+      "train_flag_episodes": 0,
+      "ram_evaluations": 2,
+      "ram_clears": 0,
+      "detection": {
+        "truth": 92,
+        "predicted": 92,
+        "matched": 74
+      },
+      "precision": 0.8043478260869565,
+      "recall": 0.8043478260869565,
+      "vision": {
+        "log": "stage-vision-8-4.jsonl",
+        "delay": 37,
+        "reason": "mario_missing",
+        "max_x": 135,
+        "flag_get": false,
+        "frames": 87,
+        "checked_images": 13
+      },
+      "params": {
+        "mode": "rules",
+        "period": 9,
+        "hold": 5,
+        "offset": 0,
+        "lead": 40,
+        "cruise_jump": false,
+        "depth": 100,
+        "schedule": [
+          {
+            "at": 52,
+            "params": {
+              "mode": "periodic",
+              "period": 9,
+              "hold": 6,
+              "offset": 0,
+              "lead": 40,
+              "cruise_jump": false,
+              "depth": 100
+            }
+          }
+        ]
+      },
+      "evaluation": [
+        {
+          "delay": 37,
+          "max_x": 1188,
+          "peak_step": 92,
+          "frames": 517,
+          "reason": "mario_missing"
+        },
+        {
+          "delay": 79,
+          "max_x": 1188,
+          "peak_step": 92,
+          "frames": 559,
+          "reason": "mario_missing"
+        }
+      ],
+      "train_delays": [
+        0,
+        11
+      ]
+    }
+  }
+}

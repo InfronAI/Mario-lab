@@ -1,0 +1,27 @@
+flowchart TB
+  cli["命令行 · python -m mario_lab"]
+  ui["WebUI · 模拟控制台 / 实验流程 / 关卡实验 / 训练监控"]
+  api["dashboard · 本机 HTTP 服务"]
+  fit["training · 采集、拟合与路线搜索"]
+  evals["evaluation · 配对开局与复验"]
+  engine["simulation · NES 环境、对局、回放"]
+  vision["vision · RAM 框、YOLO、RGB 校正"]
+  policy["policies · 规则、Laya、逐关策略、路线匹配"]
+  model[("models / datasets · 权重、示范、数据集、评估报告")]
+  logs[("runs · 回放、检测器指标、任务进度")]
+  cli --> fit & evals & engine
+  ui <-->|HTTP / NDJSON| api
+  api -->|实时模拟或重放| engine
+  api -->|读取记录| model & logs
+  fit --> engine
+  evals --> engine
+  engine --> vision & policy
+  fit -->|发布训练产物| model
+  evals -->|写入评测结果| model
+  engine -->|记录回合| logs
+  classDef entry fill:#edf4ff,stroke:#436790,color:#173754
+  classDef compute fill:#e5f1eb,stroke:#4b7e67,color:#173e30
+  classDef store fill:#fff3db,stroke:#ad8a43,color:#604719
+  class cli,ui,api entry
+  class fit,evals,engine,vision,policy compute
+  class model,logs store

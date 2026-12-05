@@ -1,0 +1,32 @@
+flowchart TB
+  env["NES · 重置关卡、设定种子与开局等待"]
+  rgb["RGB 画面"]
+  ram["模拟器 RAM"]
+  labels["画面与 RAM 近似标注"]
+  visual["监督训练 YOLO / 拟合 RGB 模板"]
+  boxes["感知输出 · 角色、敌人与地形"]
+  state["状态 · 运动、地形、距离、前次动作"]
+  select["规则 / 随机 / Laya / 逐关策略"]
+  demos["搜索成功按键，从起点验证并采集画面"]
+  match["路线策略 · 当前画面与示范匹配"]
+  pad["手柄动作 · 通常保持 5 步"]
+  log["JSONL · 观测摘要、决策、执行步数、奖励、结局"]
+  env --> rgb & ram
+  rgb --> labels
+  ram --> labels
+  labels --> visual
+  rgb --> boxes
+  visual -.->|加载权重或模板| boxes
+  ram -.->|RAM 基线| boxes
+  boxes --> state --> select --> pad
+  env --> demos
+  demos -.->|加载视觉示范| match
+  rgb --> match --> pad
+  pad -->|推进至下次观测或终局| env
+  pad --> log
+  classDef observe fill:#edf4ff,stroke:#436790,color:#173754
+  classDef offline fill:#fff3db,stroke:#ad8a43,color:#604719
+  classDef online fill:#e5f1eb,stroke:#4b7e67,color:#173e30
+  class env,rgb,ram,log observe
+  class labels,visual,demos offline
+  class boxes,state,select,match,pad online

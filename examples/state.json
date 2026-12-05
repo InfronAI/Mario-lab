@@ -1,0 +1,5 @@
+{
+  "feet_y": 208, "velocity_y": 0, "motion": "grounded",
+  "terrain": {"kind": "continuous"}, "enemy_dx": 20, "obstacle_dx": null,
+  "previous_action": "right_run", "jump_held": false, "frames_per_action": 5
+}

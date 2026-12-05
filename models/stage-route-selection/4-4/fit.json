@@ -1,0 +1,348 @@
+{
+  "stage": "4-4",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 560,
+  "cadence": 5,
+  "source_sha256": "c508f4ac53e886bf83757e193695cbe182a2cb4ce63b3858b8c779c3b7a5402e",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 2771
+    },
+    {
+      "delay": 11,
+      "reason": "flag_get",
+      "max_x": 2773
+    },
+    {
+      "delay": 22,
+      "reason": "flag_get",
+      "max_x": 2773
+    },
+    {
+      "delay": 33,
+      "reason": "death",
+      "max_x": 2692
+    },
+    {
+      "delay": 51,
+      "reason": "flag_get",
+      "max_x": 2773
+    },
+    {
+      "delay": 73,
+      "reason": "flag_get",
+      "max_x": 2773
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 2646
+    },
+    {
+      "delay": 161,
+      "reason": "flag_get",
+      "max_x": 2771
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0
+      ],
+      "model_sha256": "bcfdd203fa6493d79c08cae7e42c699106d8f56bbe504c384c042218387382ad",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 33,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 51,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 73,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 117,
+          "reason": "flag_get",
+          "max_x": 2771
+        },
+        {
+          "delay": 161,
+          "reason": "flag_get",
+          "max_x": 2771
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11
+      ],
+      "model_sha256": "de5b749c8f84fb90806637f7c5470408186e8f24ee47eb26851b4ff7b7606e90",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "death",
+          "max_x": 2516
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 2773
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 2773
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 2692
+        },
+        {
+          "delay": 51,
+          "reason": "flag_get",
+          "max_x": 2773
+        },
+        {
+          "delay": 73,
+          "reason": "flag_get",
+          "max_x": 2773
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 2646
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 2519
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "delay": 0,
+      "x": 2771,
+      "cleared": true,
+      "actions": [
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          6
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          51
+        ],
+        [
+          "right_run_jump",
+          4
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          6
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          4
+        ],
+        [
+          "left",
+          16
+        ],
+        [
+          "right_run",
+          44
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_jump",
+          3
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          1
+        ],
+        [
+          "right_jump",
+          3
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right_run",
+          2
+        ]
+      ],
+      "branches": 1144,
+      "nodes": 128,
+      "warmup_decisions": 180,
+      "section": 0,
+      "decisions": 224,
+      "ending": "flag_get",
+      "transitions": []
+    }
+  ],
+  "model_sha256": "bcfdd203fa6493d79c08cae7e42c699106d8f56bbe504c384c042218387382ad"
+}

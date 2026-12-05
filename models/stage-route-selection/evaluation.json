@@ -1,0 +1,4788 @@
+{
+  "heldout": [
+    37,
+    101,
+    149,
+    43,
+    97,
+    173
+  ],
+  "stages": {
+    "1-1": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "8f1f279c6a461c59dcf12a39800039ba14f6fffb82ad45144072b1f5c4ea4a59",
+      "model_sha256": "8f1f279c6a461c59dcf12a39800039ba14f6fffb82ad45144072b1f5c4ea4a59",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 8,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-1-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1315,
+            "checked_images": 258
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-1-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1315,
+            "checked_images": 258
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-1-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1379,
+            "checked_images": 258
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-1-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1379,
+            "checked_images": 258
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-1-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1427,
+            "checked_images": 258
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-1-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1427,
+            "checked_images": 258
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-1-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1321,
+            "checked_images": 258
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-1-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1321,
+            "checked_images": 258
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-1-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1375,
+            "checked_images": 258
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-1-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1375,
+            "checked_images": 258
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-1-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1451,
+            "checked_images": 258
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-1-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3161,
+            "frames": 1451,
+            "checked_images": 258
+          }
+        }
+      ]
+    },
+    "1-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "5b4ae2af75f58c013949c63a6230d0dda14b41d2328b45d06219d932a8abd3ea",
+      "model_sha256": "5b4ae2af75f58c013949c63a6230d0dda14b41d2328b45d06219d932a8abd3ea",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-1-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 98,
+            "checked_images": 15
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-1-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 98,
+            "checked_images": 15
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-1-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 137,
+            "frames": 162,
+            "checked_images": 15
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-1-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 137,
+            "frames": 162,
+            "checked_images": 15
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-1-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 113,
+            "frames": 202,
+            "checked_images": 13
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-1-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 113,
+            "frames": 202,
+            "checked_images": 13
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-1-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 104,
+            "checked_images": 15
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-1-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 104,
+            "checked_images": 15
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-1-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 143,
+            "frames": 160,
+            "checked_images": 15
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-1-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 143,
+            "frames": 160,
+            "checked_images": 15
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-1-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 971,
+            "frames": 620,
+            "checked_images": 92
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-1-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 971,
+            "frames": 620,
+            "checked_images": 92
+          }
+        }
+      ]
+    },
+    "1-3": {
+      "selected": true,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "d0726d7d8f598ec29656c0c68df4f12477b1cf3f98b7748a2b356cab052423fb",
+      "model_sha256": "543fc14745d3c5245938378b729188200ecf5d90d70c3486743a9cbb3170c88a",
+      "demonstrations": [
+        11
+      ],
+      "baseline_fit_wins": 3,
+      "fit_wins": 4,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-1-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 639,
+            "checked_images": 123
+          },
+          "current": {
+            "delay": 37,
+            "log": "selected-route-1-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 639,
+            "checked_images": 123
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-1-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1241,
+            "frames": 644,
+            "checked_images": 111
+          },
+          "current": {
+            "delay": 101,
+            "log": "selected-route-1-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 703,
+            "checked_images": 123
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-1-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1241,
+            "frames": 692,
+            "checked_images": 111
+          },
+          "current": {
+            "delay": 149,
+            "log": "selected-route-1-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 751,
+            "checked_images": 123
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-1-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2425,
+            "frames": 985,
+            "checked_images": 191
+          },
+          "current": {
+            "delay": 43,
+            "log": "selected-route-1-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2425,
+            "frames": 985,
+            "checked_images": 191
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-1-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1720,
+            "frames": 720,
+            "checked_images": 127
+          },
+          "current": {
+            "delay": 97,
+            "log": "selected-route-1-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 699,
+            "checked_images": 123
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-1-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 775,
+            "checked_images": 123
+          },
+          "current": {
+            "delay": 173,
+            "log": "selected-route-1-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1488,
+            "frames": 775,
+            "checked_images": 123
+          }
+        }
+      ]
+    },
+    "1-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "08557c36b42307e29d738b99113f56e41f932a299587bac7d46eb0f26c478c53",
+      "model_sha256": "08557c36b42307e29d738b99113f56e41f932a299587bac7d46eb0f26c478c53",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 4,
+      "fit_wins": 4,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-1-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 854,
+            "checked_images": 166
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-1-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 854,
+            "checked_images": 166
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-1-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 918,
+            "checked_images": 166
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-1-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 918,
+            "checked_images": 166
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-1-4-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2261,
+            "frames": 1008,
+            "checked_images": 174
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-1-4-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2261,
+            "frames": 1008,
+            "checked_images": 174
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-1-4-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2261,
+            "frames": 902,
+            "checked_images": 174
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-1-4-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2261,
+            "frames": 902,
+            "checked_images": 174
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-1-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 914,
+            "checked_images": 166
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-1-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 914,
+            "checked_images": 166
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-1-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 990,
+            "checked_images": 166
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-1-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2229,
+            "frames": 990,
+            "checked_images": 166
+          }
+        }
+      ]
+    },
+    "2-1": {
+      "selected": true,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "f32d45ef089f9f8ad4f4cd9eb7379c50a2864180f8b960b6a2eada3c5df0b892",
+      "model_sha256": "51fde59d076793a09b3e79b2afc43ff7696195e5bec12ee68bb9b748e2ab2b0c",
+      "demonstrations": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "baseline_fit_wins": 5,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-2-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1424,
+            "checked_images": 280
+          },
+          "current": {
+            "delay": 37,
+            "log": "selected-route-2-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1424,
+            "checked_images": 280
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-2-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1488,
+            "checked_images": 280
+          },
+          "current": {
+            "delay": 101,
+            "log": "selected-route-2-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1488,
+            "checked_images": 280
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-2-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1536,
+            "checked_images": 280
+          },
+          "current": {
+            "delay": 149,
+            "log": "selected-route-2-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1536,
+            "checked_images": 280
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-2-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 447,
+            "frames": 274,
+            "checked_images": 49
+          },
+          "current": {
+            "delay": 43,
+            "log": "selected-route-2-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 447,
+            "frames": 274,
+            "checked_images": 49
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-2-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1484,
+            "checked_images": 280
+          },
+          "current": {
+            "delay": 97,
+            "log": "selected-route-2-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1484,
+            "checked_images": 280
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-2-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1560,
+            "checked_images": 280
+          },
+          "current": {
+            "delay": 173,
+            "log": "selected-route-2-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1560,
+            "checked_images": 280
+          }
+        }
+      ]
+    },
+    "2-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "585d25fd988d8e871020d89015556120e24481c4d39726f70e6878006bf53c9f",
+      "model_sha256": "585d25fd988d8e871020d89015556120e24481c4d39726f70e6878006bf53c9f",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-2-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 287,
+            "frames": 192,
+            "checked_images": 33
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-2-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 287,
+            "frames": 192,
+            "checked_images": 33
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-2-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1243,
+            "frames": 822,
+            "checked_images": 147
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-2-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1243,
+            "frames": 822,
+            "checked_images": 147
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-2-2-delay149.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 2995,
+            "frames": 3349,
+            "checked_images": 642
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-2-2-delay149.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 2995,
+            "frames": 3349,
+            "checked_images": 642
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-2-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 332,
+            "frames": 260,
+            "checked_images": 46
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-2-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 332,
+            "frames": 260,
+            "checked_images": 46
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-2-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 693,
+            "frames": 570,
+            "checked_images": 97
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-2-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 693,
+            "frames": 570,
+            "checked_images": 97
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-2-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1228,
+            "frames": 870,
+            "checked_images": 142
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-2-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1228,
+            "frames": 870,
+            "checked_images": 142
+          }
+        }
+      ]
+    },
+    "2-3": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "cbdee51705f8a7f74421a594c64f4b860642100ad5ec9b14bb81ff45871a519b",
+      "model_sha256": "cbdee51705f8a7f74421a594c64f4b860642100ad5ec9b14bb81ff45871a519b",
+      "demonstrations": [
+        11
+      ],
+      "baseline_fit_wins": 1,
+      "fit_wins": 1,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-2-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 905,
+            "frames": 354,
+            "checked_images": 66
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-2-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 905,
+            "frames": 354,
+            "checked_images": 66
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-2-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 713,
+            "frames": 354,
+            "checked_images": 53
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-2-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 713,
+            "frames": 354,
+            "checked_images": 53
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-2-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 737,
+            "frames": 410,
+            "checked_images": 55
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-2-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 737,
+            "frames": 410,
+            "checked_images": 55
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-2-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1336,
+            "frames": 514,
+            "checked_images": 97
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-2-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1336,
+            "frames": 514,
+            "checked_images": 97
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-2-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1336,
+            "frames": 568,
+            "checked_images": 97
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-2-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1336,
+            "frames": 568,
+            "checked_images": 97
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-2-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 953,
+            "frames": 506,
+            "checked_images": 69
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-2-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 953,
+            "frames": 506,
+            "checked_images": 69
+          }
+        }
+      ]
+    },
+    "2-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "c3a2b6762270fc389510d0a8876f66dce1d5afbc390de223eb8d5e354862f8d3",
+      "model_sha256": "c3a2b6762270fc389510d0a8876f66dce1d5afbc390de223eb8d5e354862f8d3",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-2-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 498,
+            "checked_images": 95
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-2-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 498,
+            "checked_images": 95
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-2-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 562,
+            "checked_images": 95
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-2-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 562,
+            "checked_images": 95
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-2-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 745,
+            "frames": 404,
+            "checked_images": 53
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-2-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 745,
+            "frames": 404,
+            "checked_images": 53
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-2-4-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2248,
+            "frames": 947,
+            "checked_images": 183
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-2-4-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2248,
+            "frames": 947,
+            "checked_images": 183
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-2-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 558,
+            "checked_images": 95
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-2-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 558,
+            "checked_images": 95
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-2-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 634,
+            "checked_images": 95
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-2-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1359,
+            "frames": 634,
+            "checked_images": 95
+          }
+        }
+      ]
+    },
+    "3-1": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "5633b437e77ae2a588725af3deb9f94c2d465fc950f0cbb2057d9ed7860154bf",
+      "model_sha256": "5633b437e77ae2a588725af3deb9f94c2d465fc950f0cbb2057d9ed7860154bf",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 6,
+      "fit_wins": 6,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-3-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1891,
+            "checked_images": 373
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-3-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1891,
+            "checked_images": 373
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-3-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1955,
+            "checked_images": 373
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-3-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1955,
+            "checked_images": 373
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-3-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 2003,
+            "checked_images": 373
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-3-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 2003,
+            "checked_images": 373
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-3-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1897,
+            "checked_images": 373
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-3-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3193,
+            "frames": 1897,
+            "checked_images": 373
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-3-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1797,
+            "frames": 1164,
+            "checked_images": 216
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-3-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1797,
+            "frames": 1164,
+            "checked_images": 216
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-3-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1797,
+            "frames": 1240,
+            "checked_images": 216
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-3-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1797,
+            "frames": 1240,
+            "checked_images": 216
+          }
+        }
+      ]
+    },
+    "3-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "6c8c9c3acb87dbab07fea8adee57768a1661b846961c8726d6a7e50ff61c3e20",
+      "model_sha256": "6c8c9c3acb87dbab07fea8adee57768a1661b846961c8726d6a7e50ff61c3e20",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 8,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-3-2-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1398,
+            "checked_images": 275
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-3-2-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1398,
+            "checked_images": 275
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-3-2-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1462,
+            "checked_images": 275
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-3-2-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1462,
+            "checked_images": 275
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-3-2-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1510,
+            "checked_images": 275
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-3-2-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1510,
+            "checked_images": 275
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-3-2-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1404,
+            "checked_images": 275
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-3-2-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1404,
+            "checked_images": 275
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-3-2-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1458,
+            "checked_images": 275
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-3-2-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1458,
+            "checked_images": 275
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-3-2-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1534,
+            "checked_images": 275
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-3-2-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3337,
+            "frames": 1534,
+            "checked_images": 275
+          }
+        }
+      ]
+    },
+    "3-3": {
+      "selected": true,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "a65028d99e86ac2cb64f5dc9ca188909f482c76b94b187d33230d9e9a89bc668",
+      "model_sha256": "5f2736897d6223b2d418626b16bc11b5bf031ecec1727302244dca448d8f2d04",
+      "demonstrations": [
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-3-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 585,
+            "frames": 233,
+            "checked_images": 42
+          },
+          "current": {
+            "delay": 37,
+            "log": "selected-route-3-3-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2409,
+            "frames": 913,
+            "checked_images": 178
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-3-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 585,
+            "frames": 297,
+            "checked_images": 42
+          },
+          "current": {
+            "delay": 101,
+            "log": "selected-route-3-3-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2409,
+            "frames": 977,
+            "checked_images": 178
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-3-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 585,
+            "frames": 345,
+            "checked_images": 42
+          },
+          "current": {
+            "delay": 149,
+            "log": "selected-route-3-3-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2409,
+            "frames": 1025,
+            "checked_images": 178
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-3-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 585,
+            "frames": 239,
+            "checked_images": 42
+          },
+          "current": {
+            "delay": 43,
+            "log": "selected-route-3-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2409,
+            "frames": 919,
+            "checked_images": 178
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-3-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 585,
+            "frames": 293,
+            "checked_images": 42
+          },
+          "current": {
+            "delay": 97,
+            "log": "selected-route-3-3-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2409,
+            "frames": 973,
+            "checked_images": 178
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-3-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 585,
+            "frames": 369,
+            "checked_images": 42
+          },
+          "current": {
+            "delay": 173,
+            "log": "selected-route-3-3-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2409,
+            "frames": 1049,
+            "checked_images": 178
+          }
+        }
+      ]
+    },
+    "3-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "13a98c0f4123fc34d4672185dfb6fdbdb8607b4ed49e42e6015dacca072a96ba",
+      "model_sha256": "13a98c0f4123fc34d4672185dfb6fdbdb8607b4ed49e42e6015dacca072a96ba",
+      "demonstrations": [
+        0
+      ],
+      "baseline_fit_wins": 1,
+      "fit_wins": 1,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-3-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1405,
+            "frames": 658,
+            "checked_images": 127
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-3-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1405,
+            "frames": 658,
+            "checked_images": 127
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-3-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1399,
+            "frames": 720,
+            "checked_images": 126
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-3-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1399,
+            "frames": 720,
+            "checked_images": 126
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-3-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1543,
+            "frames": 816,
+            "checked_images": 136
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-3-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1543,
+            "frames": 816,
+            "checked_images": 136
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-3-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1399,
+            "frames": 662,
+            "checked_images": 126
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-3-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1399,
+            "frames": 662,
+            "checked_images": 126
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-3-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1543,
+            "frames": 764,
+            "checked_images": 136
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-3-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1543,
+            "frames": 764,
+            "checked_images": 136
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-3-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1411,
+            "frames": 796,
+            "checked_images": 127
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-3-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1411,
+            "frames": 796,
+            "checked_images": 127
+          }
+        }
+      ]
+    },
+    "4-1": {
+      "selected": true,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "eda10070fa6e234d7e19c59bc5ea2c5a57689ace3912cfc7ccd84c1b126abad5",
+      "model_sha256": "73c58286ce4b0c23a1f50ce58c33cc47d39fc7f74bec9e80c540a1feb1f85a13",
+      "demonstrations": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "baseline_fit_wins": 6,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-4-1-delay37.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 3427,
+            "frames": 2537,
+            "checked_images": 502
+          },
+          "current": {
+            "delay": 37,
+            "log": "selected-route-4-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1555,
+            "checked_images": 306
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-4-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1624,
+            "checked_images": 307
+          },
+          "current": {
+            "delay": 101,
+            "log": "selected-route-4-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1619,
+            "checked_images": 306
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-4-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1672,
+            "checked_images": 307
+          },
+          "current": {
+            "delay": 149,
+            "log": "selected-route-4-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1667,
+            "checked_images": 306
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-4-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1561,
+            "checked_images": 306
+          },
+          "current": {
+            "delay": 43,
+            "log": "selected-route-4-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1561,
+            "checked_images": 306
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-4-1-delay97.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 3427,
+            "frames": 2597,
+            "checked_images": 502
+          },
+          "current": {
+            "delay": 97,
+            "log": "selected-route-4-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1615,
+            "checked_images": 306
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-4-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1691,
+            "checked_images": 306
+          },
+          "current": {
+            "delay": 173,
+            "log": "selected-route-4-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3593,
+            "frames": 1691,
+            "checked_images": 306
+          }
+        }
+      ]
+    },
+    "4-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "ee4d5feac1ed03657f15d3022f54bd60022b14cc32f9c4f48c8a565688c5d409",
+      "model_sha256": "ee4d5feac1ed03657f15d3022f54bd60022b14cc32f9c4f48c8a565688c5d409",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-4-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 151,
+            "checked_images": 25
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-4-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 151,
+            "checked_images": 25
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-4-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 215,
+            "checked_images": 25
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-4-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 215,
+            "checked_images": 25
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-4-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 263,
+            "checked_images": 25
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-4-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 263,
+            "checked_images": 25
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-4-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 157,
+            "checked_images": 25
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-4-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 157,
+            "checked_images": 25
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-4-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 211,
+            "checked_images": 25
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-4-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 211,
+            "checked_images": 25
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-4-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 287,
+            "checked_images": 25
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-4-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 285,
+            "frames": 287,
+            "checked_images": 25
+          }
+        }
+      ]
+    },
+    "4-3": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "53ba33074d7c21ffc94a86cd9c41d6c3a182665ed7223279cbfd4c555c2e70f6",
+      "model_sha256": "53ba33074d7c21ffc94a86cd9c41d6c3a182665ed7223279cbfd4c555c2e70f6",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 8,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-4-3-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 888,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-4-3-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 888,
+            "checked_images": 173
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-4-3-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 952,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-4-3-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 952,
+            "checked_images": 173
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-4-3-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 1000,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-4-3-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 1000,
+            "checked_images": 173
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-4-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 894,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-4-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 894,
+            "checked_images": 173
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-4-3-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 948,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-4-3-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 948,
+            "checked_images": 173
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-4-3-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 1024,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-4-3-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2345,
+            "frames": 1024,
+            "checked_images": 173
+          }
+        }
+      ]
+    },
+    "4-4": {
+      "selected": true,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "c508f4ac53e886bf83757e193695cbe182a2cb4ce63b3858b8c779c3b7a5402e",
+      "model_sha256": "bcfdd203fa6493d79c08cae7e42c699106d8f56bbe504c384c042218387382ad",
+      "demonstrations": [
+        0
+      ],
+      "baseline_fit_wins": 6,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-4-4-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2771,
+            "frames": 1156,
+            "checked_images": 226
+          },
+          "current": {
+            "delay": 37,
+            "log": "selected-route-4-4-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2771,
+            "frames": 1156,
+            "checked_images": 226
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-4-4-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2773,
+            "frames": 1235,
+            "checked_images": 229
+          },
+          "current": {
+            "delay": 101,
+            "log": "selected-route-4-4-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2771,
+            "frames": 1220,
+            "checked_images": 226
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-4-4-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2773,
+            "frames": 1283,
+            "checked_images": 229
+          },
+          "current": {
+            "delay": 149,
+            "log": "selected-route-4-4-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2771,
+            "frames": 1268,
+            "checked_images": 226
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-4-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2675,
+            "frames": 1130,
+            "checked_images": 220
+          },
+          "current": {
+            "delay": 43,
+            "log": "selected-route-4-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2675,
+            "frames": 1130,
+            "checked_images": 220
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-4-4-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2773,
+            "frames": 1231,
+            "checked_images": 229
+          },
+          "current": {
+            "delay": 97,
+            "log": "selected-route-4-4-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2771,
+            "frames": 1216,
+            "checked_images": 226
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-4-4-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2773,
+            "frames": 1307,
+            "checked_images": 229
+          },
+          "current": {
+            "delay": 173,
+            "log": "selected-route-4-4-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2771,
+            "frames": 1292,
+            "checked_images": 226
+          }
+        }
+      ]
+    },
+    "5-1": {
+      "selected": true,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "15fe30499f65cff5ab64fe73a05f911d4be447c202c2812670037a10b93930b1",
+      "model_sha256": "097be4247839cc5381aa2bad2407c5f032f638cad69c282a198d48f46fa86b56",
+      "demonstrations": [
+        0,
+        22,
+        33
+      ],
+      "baseline_fit_wins": 1,
+      "fit_wins": 3,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-5-1-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 504,
+            "checked_images": 96
+          },
+          "current": {
+            "delay": 37,
+            "log": "selected-route-5-1-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 504,
+            "checked_images": 96
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-5-1-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 568,
+            "checked_images": 96
+          },
+          "current": {
+            "delay": 101,
+            "log": "selected-route-5-1-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 568,
+            "checked_images": 96
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-5-1-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 616,
+            "checked_images": 96
+          },
+          "current": {
+            "delay": 149,
+            "log": "selected-route-5-1-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 616,
+            "checked_images": 96
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-5-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 510,
+            "checked_images": 96
+          },
+          "current": {
+            "delay": 43,
+            "log": "selected-route-5-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 510,
+            "checked_images": 96
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-5-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 564,
+            "checked_images": 96
+          },
+          "current": {
+            "delay": 97,
+            "log": "selected-route-5-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 564,
+            "checked_images": 96
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-5-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 640,
+            "checked_images": 96
+          },
+          "current": {
+            "delay": 173,
+            "log": "selected-route-5-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1355,
+            "frames": 640,
+            "checked_images": 96
+          }
+        }
+      ]
+    },
+    "5-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "e6db7b0e779105d5ee5944556605c8510163886cd5dedd1e5365dac2b53a4d9c",
+      "model_sha256": "e6db7b0e779105d5ee5944556605c8510163886cd5dedd1e5365dac2b53a4d9c",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 3,
+      "fit_wins": 3,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-5-2-delay37.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 260,
+            "frames": 2537,
+            "checked_images": 502
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-5-2-delay37.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 260,
+            "frames": 2537,
+            "checked_images": 502
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-5-2-delay101.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 260,
+            "frames": 2601,
+            "checked_images": 502
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-5-2-delay101.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 260,
+            "frames": 2601,
+            "checked_images": 502
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-5-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1277,
+            "frames": 610,
+            "checked_images": 95
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-5-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1277,
+            "frames": 610,
+            "checked_images": 95
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-5-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 740,
+            "frames": 328,
+            "checked_images": 59
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-5-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 740,
+            "frames": 328,
+            "checked_images": 59
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-5-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1307,
+            "frames": 568,
+            "checked_images": 97
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-5-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1307,
+            "frames": 568,
+            "checked_images": 97
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-5-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 740,
+            "frames": 458,
+            "checked_images": 59
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-5-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 740,
+            "frames": 458,
+            "checked_images": 59
+          }
+        }
+      ]
+    },
+    "5-3": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "cbcd204281f0a4cefd3a049a6c25b681d3e7794bec09142f676c192e808e878e",
+      "model_sha256": "cbcd204281f0a4cefd3a049a6c25b681d3e7794bec09142f676c192e808e878e",
+      "demonstrations": [
+        0
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-5-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2001,
+            "frames": 806,
+            "checked_images": 156
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-5-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2001,
+            "frames": 806,
+            "checked_images": 156
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-5-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 84,
+            "frames": 130,
+            "checked_images": 8
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-5-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 84,
+            "frames": 130,
+            "checked_images": 8
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-5-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 276,
+            "frames": 242,
+            "checked_images": 21
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-5-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 276,
+            "frames": 242,
+            "checked_images": 21
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-5-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 605,
+            "frames": 266,
+            "checked_images": 47
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-5-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 605,
+            "frames": 266,
+            "checked_images": 47
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-5-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 90,
+            "frames": 128,
+            "checked_images": 9
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-5-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 90,
+            "frames": 128,
+            "checked_images": 9
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-5-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1186,
+            "frames": 632,
+            "checked_images": 94
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-5-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1186,
+            "frames": 632,
+            "checked_images": 94
+          }
+        }
+      ]
+    },
+    "5-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "7a374c4ad1aa323a555ca18a8b658827225b42d6bcd6c275cd31578ed703b387",
+      "model_sha256": "7a374c4ad1aa323a555ca18a8b658827225b42d6bcd6c275cd31578ed703b387",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-5-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1781,
+            "frames": 710,
+            "checked_images": 137
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-5-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1781,
+            "frames": 710,
+            "checked_images": 137
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-5-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 751,
+            "frames": 358,
+            "checked_images": 54
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-5-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 751,
+            "frames": 358,
+            "checked_images": 54
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-5-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 694,
+            "frames": 387,
+            "checked_images": 50
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-5-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 694,
+            "frames": 387,
+            "checked_images": 50
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-5-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 961,
+            "frames": 370,
+            "checked_images": 68
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-5-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 961,
+            "frames": 370,
+            "checked_images": 68
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-5-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1781,
+            "frames": 770,
+            "checked_images": 137
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-5-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1781,
+            "frames": 770,
+            "checked_images": 137
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-5-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1072,
+            "frames": 537,
+            "checked_images": 75
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-5-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1072,
+            "frames": 537,
+            "checked_images": 75
+          }
+        }
+      ]
+    },
+    "6-1": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "2eff56f71e7e2cfd0b69bba4f585d2eaccf5f5b36c0cef59b6243c07a35083c0",
+      "model_sha256": "2eff56f71e7e2cfd0b69bba4f585d2eaccf5f5b36c0cef59b6243c07a35083c0",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 8,
+      "fit_wins": 8,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-6-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1499,
+            "checked_images": 295
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-6-1-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1499,
+            "checked_images": 295
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-6-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1563,
+            "checked_images": 295
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-6-1-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1563,
+            "checked_images": 295
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-6-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1611,
+            "checked_images": 295
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-6-1-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1611,
+            "checked_images": 295
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-6-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1505,
+            "checked_images": 295
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-6-1-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1505,
+            "checked_images": 295
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-6-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1559,
+            "checked_images": 295
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-6-1-delay97.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1559,
+            "checked_images": 295
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-6-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1635,
+            "checked_images": 295
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-6-1-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2969,
+            "frames": 1635,
+            "checked_images": 295
+          }
+        }
+      ]
+    },
+    "6-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "497a47d159afba0e46cf17a840fec924bf2d81c17894572ef360ecb3d1c5ff60",
+      "model_sha256": "497a47d159afba0e46cf17a840fec924bf2d81c17894572ef360ecb3d1c5ff60",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 5,
+      "fit_wins": 5,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-6-2-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2034,
+            "checked_images": 402
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-6-2-delay37.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2034,
+            "checked_images": 402
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-6-2-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2098,
+            "checked_images": 402
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-6-2-delay101.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2098,
+            "checked_images": 402
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-6-2-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2146,
+            "checked_images": 402
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-6-2-delay149.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2146,
+            "checked_images": 402
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-6-2-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 1997,
+            "checked_images": 393
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-6-2-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 1997,
+            "checked_images": 393
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-6-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 3221,
+            "frames": 1952,
+            "checked_images": 373
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-6-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 3221,
+            "frames": 1952,
+            "checked_images": 373
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-6-2-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2127,
+            "checked_images": 393
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-6-2-delay173.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 3449,
+            "frames": 2127,
+            "checked_images": 393
+          }
+        }
+      ]
+    },
+    "6-3": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "35c88d23b42c5f610d1b6d213fbbc557a25efaea3a40f318d536989424235bb0",
+      "model_sha256": "35c88d23b42c5f610d1b6d213fbbc557a25efaea3a40f318d536989424235bb0",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-6-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1769,
+            "frames": 736,
+            "checked_images": 142
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-6-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1769,
+            "frames": 736,
+            "checked_images": 142
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-6-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 923,
+            "frames": 452,
+            "checked_images": 73
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-6-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 923,
+            "frames": 452,
+            "checked_images": 73
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-6-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2020,
+            "frames": 1003,
+            "checked_images": 173
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-6-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2020,
+            "frames": 1003,
+            "checked_images": 173
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-6-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2665,
+            "frames": 1057,
+            "checked_images": 205
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-6-3-delay43.jsonl",
+            "reason": "flag_get",
+            "flag_get": true,
+            "max_x": 2665,
+            "frames": 1057,
+            "checked_images": 205
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-6-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1769,
+            "frames": 796,
+            "checked_images": 142
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-6-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1769,
+            "frames": 796,
+            "checked_images": 142
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-6-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1640,
+            "frames": 822,
+            "checked_images": 132
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-6-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1640,
+            "frames": 822,
+            "checked_images": 132
+          }
+        }
+      ]
+    },
+    "6-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "b26c45b799ddd505c522c53ac5805a4a76ddc927cd5f1b8b2e69dc4a59b8fd3c",
+      "model_sha256": "b26c45b799ddd505c522c53ac5805a4a76ddc927cd5f1b8b2e69dc4a59b8fd3c",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-6-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1331,
+            "frames": 515,
+            "checked_images": 98
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-6-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1331,
+            "frames": 515,
+            "checked_images": 98
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-6-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1592,
+            "frames": 688,
+            "checked_images": 120
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-6-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1592,
+            "frames": 688,
+            "checked_images": 120
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-6-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2217,
+            "frames": 1018,
+            "checked_images": 176
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-6-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2217,
+            "frames": 1018,
+            "checked_images": 176
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-6-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2037,
+            "frames": 852,
+            "checked_images": 164
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-6-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2037,
+            "frames": 852,
+            "checked_images": 164
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-6-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1331,
+            "frames": 575,
+            "checked_images": 98
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-6-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1331,
+            "frames": 575,
+            "checked_images": 98
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-6-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1331,
+            "frames": 651,
+            "checked_images": 98
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-6-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1331,
+            "frames": 651,
+            "checked_images": 98
+          }
+        }
+      ]
+    },
+    "7-1": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "3f6b2d574894fcb5c21aa9e35df8fced97e7fa183d02b17921306c7aff94d7e8",
+      "model_sha256": "3f6b2d574894fcb5c21aa9e35df8fced97e7fa183d02b17921306c7aff94d7e8",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-7-1-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 263,
+            "frames": 140,
+            "checked_images": 23
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-7-1-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 263,
+            "frames": 140,
+            "checked_images": 23
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-7-1-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 269,
+            "frames": 206,
+            "checked_images": 23
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-7-1-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 269,
+            "frames": 206,
+            "checked_images": 23
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-7-1-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1363,
+            "frames": 736,
+            "checked_images": 120
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-7-1-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1363,
+            "frames": 736,
+            "checked_images": 120
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-7-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 853,
+            "frames": 378,
+            "checked_images": 69
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-7-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 853,
+            "frames": 378,
+            "checked_images": 69
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-7-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 269,
+            "frames": 202,
+            "checked_images": 23
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-7-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 269,
+            "frames": 202,
+            "checked_images": 23
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-7-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 517,
+            "frames": 396,
+            "checked_images": 47
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-7-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 517,
+            "frames": 396,
+            "checked_images": 47
+          }
+        }
+      ]
+    },
+    "7-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "719e65ce86661ee87aa5bbcbf5fb66971441be86a20024b9a6d4568b8e2cf9f2",
+      "model_sha256": "719e65ce86661ee87aa5bbcbf5fb66971441be86a20024b9a6d4568b8e2cf9f2",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-7-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 287,
+            "frames": 192,
+            "checked_images": 33
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-7-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 287,
+            "frames": 192,
+            "checked_images": 33
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-7-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 489,
+            "frames": 378,
+            "checked_images": 58
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-7-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 489,
+            "frames": 378,
+            "checked_images": 58
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-7-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 522,
+            "frames": 438,
+            "checked_images": 60
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-7-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 522,
+            "frames": 438,
+            "checked_images": 60
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-7-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 487,
+            "frames": 322,
+            "checked_images": 58
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-7-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 487,
+            "frames": 322,
+            "checked_images": 58
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-7-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 528,
+            "frames": 476,
+            "checked_images": 78
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-7-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 528,
+            "frames": 476,
+            "checked_images": 78
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-7-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 795,
+            "frames": 618,
+            "checked_images": 91
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-7-2-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 795,
+            "frames": 618,
+            "checked_images": 91
+          }
+        }
+      ]
+    },
+    "7-3": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "87a2059f42f2a231403ffefb0fc3bbd9a0126dcdebc55c9775b5b2dd3392f523",
+      "model_sha256": "87a2059f42f2a231403ffefb0fc3bbd9a0126dcdebc55c9775b5b2dd3392f523",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-7-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 953,
+            "frames": 370,
+            "checked_images": 69
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-7-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 953,
+            "frames": 370,
+            "checked_images": 69
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-7-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 713,
+            "frames": 354,
+            "checked_images": 53
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-7-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 713,
+            "frames": 354,
+            "checked_images": 53
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-7-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 737,
+            "frames": 410,
+            "checked_images": 55
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-7-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 737,
+            "frames": 410,
+            "checked_images": 55
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-7-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1481,
+            "frames": 552,
+            "checked_images": 104
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-7-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1481,
+            "frames": 552,
+            "checked_images": 104
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-7-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 587,
+            "frames": 308,
+            "checked_images": 45
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-7-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 587,
+            "frames": 308,
+            "checked_images": 45
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-7-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1481,
+            "frames": 682,
+            "checked_images": 104
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-7-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1481,
+            "frames": 682,
+            "checked_images": 104
+          }
+        }
+      ]
+    },
+    "7-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "09aa0150a825c0b044f8dc602d20d3ca4dbbe5c798792b1be517973352a9b3ab",
+      "model_sha256": "09aa0150a825c0b044f8dc602d20d3ca4dbbe5c798792b1be517973352a9b3ab",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-7-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2851,
+            "frames": 2330,
+            "checked_images": 461
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-7-4-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2851,
+            "frames": 2330,
+            "checked_images": 461
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-7-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2851,
+            "frames": 2394,
+            "checked_images": 461
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-7-4-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2851,
+            "frames": 2394,
+            "checked_images": 461
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-7-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2857,
+            "frames": 2444,
+            "checked_images": 461
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-7-4-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2857,
+            "frames": 2444,
+            "checked_images": 461
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-7-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2857,
+            "frames": 2338,
+            "checked_images": 461
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-7-4-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2857,
+            "frames": 2338,
+            "checked_images": 461
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-7-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2851,
+            "frames": 2390,
+            "checked_images": 461
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-7-4-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2851,
+            "frames": 2390,
+            "checked_images": 461
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-7-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2857,
+            "frames": 2468,
+            "checked_images": 461
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-7-4-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2857,
+            "frames": 2468,
+            "checked_images": 461
+          }
+        }
+      ]
+    },
+    "8-1": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "cfc004bb4126bad8001fe440bbdc72c11e14eccf1d338a42e9d0d814858d2aec",
+      "model_sha256": "cfc004bb4126bad8001fe440bbdc72c11e14eccf1d338a42e9d0d814858d2aec",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-8-1-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 486,
+            "frames": 200,
+            "checked_images": 35
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-8-1-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 486,
+            "frames": 200,
+            "checked_images": 35
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-8-1-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 162,
+            "checked_images": 15
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-8-1-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 162,
+            "checked_images": 15
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-8-1-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 156,
+            "frames": 202,
+            "checked_images": 13
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-8-1-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 156,
+            "frames": 202,
+            "checked_images": 13
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-8-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 210,
+            "frames": 114,
+            "checked_images": 17
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-8-1-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 210,
+            "frames": 114,
+            "checked_images": 17
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-8-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 158,
+            "checked_images": 15
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-8-1-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 180,
+            "frames": 158,
+            "checked_images": 15
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-8-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 138,
+            "frames": 220,
+            "checked_images": 12
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-8-1-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 138,
+            "frames": 220,
+            "checked_images": 12
+          }
+        }
+      ]
+    },
+    "8-2": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "d520119ca88a765226676688aec728fc8bb9d74d6c45613f6cd01319dd3bcf49",
+      "model_sha256": "d520119ca88a765226676688aec728fc8bb9d74d6c45613f6cd01319dd3bcf49",
+      "demonstrations": [
+        0
+      ],
+      "baseline_fit_wins": 1,
+      "fit_wins": 1,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-8-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2793,
+            "frames": 1416,
+            "checked_images": 278
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-8-2-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 2793,
+            "frames": 1416,
+            "checked_images": 278
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-8-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1126,
+            "frames": 614,
+            "checked_images": 105
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-8-2-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1126,
+            "frames": 614,
+            "checked_images": 105
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-8-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1126,
+            "frames": 662,
+            "checked_images": 105
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-8-2-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1126,
+            "frames": 662,
+            "checked_images": 105
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-8-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1646,
+            "frames": 794,
+            "checked_images": 153
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-8-2-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1646,
+            "frames": 794,
+            "checked_images": 153
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-8-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1126,
+            "frames": 610,
+            "checked_images": 105
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-8-2-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1126,
+            "frames": 610,
+            "checked_images": 105
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-8-2-delay173.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 1667,
+            "frames": 2673,
+            "checked_images": 502
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-8-2-delay173.jsonl",
+            "reason": "decision_limit",
+            "flag_get": false,
+            "max_x": 1667,
+            "frames": 2673,
+            "checked_images": 502
+          }
+        }
+      ]
+    },
+    "8-3": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "490b5737e6c9a38c49a87b850953c493db622a261c01b14970d2a5d6791ff088",
+      "model_sha256": "490b5737e6c9a38c49a87b850953c493db622a261c01b14970d2a5d6791ff088",
+      "demonstrations": [
+        0,
+        11
+      ],
+      "baseline_fit_wins": 2,
+      "fit_wins": 2,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "route-8-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1508,
+            "frames": 618,
+            "checked_images": 119
+          },
+          "current": {
+            "delay": 37,
+            "log": "route-8-3-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1508,
+            "frames": 618,
+            "checked_images": 119
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "route-8-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1508,
+            "frames": 682,
+            "checked_images": 119
+          },
+          "current": {
+            "delay": 101,
+            "log": "route-8-3-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1508,
+            "frames": 682,
+            "checked_images": 119
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "route-8-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1020,
+            "frames": 490,
+            "checked_images": 71
+          },
+          "current": {
+            "delay": 149,
+            "log": "route-8-3-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1020,
+            "frames": 490,
+            "checked_images": 71
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "route-8-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1020,
+            "frames": 384,
+            "checked_images": 71
+          },
+          "current": {
+            "delay": 43,
+            "log": "route-8-3-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1020,
+            "frames": 384,
+            "checked_images": 71
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "route-8-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1050,
+            "frames": 448,
+            "checked_images": 73
+          },
+          "current": {
+            "delay": 97,
+            "log": "route-8-3-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1050,
+            "frames": 448,
+            "checked_images": 73
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "route-8-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1508,
+            "frames": 754,
+            "checked_images": 119
+          },
+          "current": {
+            "delay": 173,
+            "log": "route-8-3-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1508,
+            "frames": 754,
+            "checked_images": 119
+          }
+        }
+      ]
+    },
+    "8-4": {
+      "selected": false,
+      "fit_delays": [
+        0,
+        11,
+        22,
+        33,
+        51,
+        73,
+        117,
+        161
+      ],
+      "source_sha256": "900f6f2934783371e2958ef9555eeecf2c3aa4dc655bcd877592707794bfc721",
+      "model_sha256": "900f6f2934783371e2958ef9555eeecf2c3aa4dc655bcd877592707794bfc721",
+      "demonstrations": [
+        0,
+        11,
+        22,
+        33
+      ],
+      "baseline_fit_wins": 4,
+      "fit_wins": 4,
+      "results": [
+        {
+          "delay": 37,
+          "baseline": {
+            "delay": 37,
+            "log": "castle-route-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1302,
+            "frames": 580,
+            "checked_images": 111
+          },
+          "current": {
+            "delay": 37,
+            "log": "castle-route-delay37.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1302,
+            "frames": 580,
+            "checked_images": 111
+          }
+        },
+        {
+          "delay": 101,
+          "baseline": {
+            "delay": 101,
+            "log": "castle-route-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1302,
+            "frames": 644,
+            "checked_images": 111
+          },
+          "current": {
+            "delay": 101,
+            "log": "castle-route-delay101.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1302,
+            "frames": 644,
+            "checked_images": 111
+          }
+        },
+        {
+          "delay": 149,
+          "baseline": {
+            "delay": 149,
+            "log": "castle-route-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1302,
+            "frames": 692,
+            "checked_images": 111
+          },
+          "current": {
+            "delay": 149,
+            "log": "castle-route-delay149.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 1302,
+            "frames": 692,
+            "checked_images": 111
+          }
+        },
+        {
+          "delay": 43,
+          "baseline": {
+            "delay": 43,
+            "log": "castle-route-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 3652,
+            "frames": 2304,
+            "checked_images": 455
+          },
+          "current": {
+            "delay": 43,
+            "log": "castle-route-delay43.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 3652,
+            "frames": 2304,
+            "checked_images": 455
+          }
+        },
+        {
+          "delay": 97,
+          "baseline": {
+            "delay": 97,
+            "log": "castle-route-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 3636,
+            "frames": 1524,
+            "checked_images": 288
+          },
+          "current": {
+            "delay": 97,
+            "log": "castle-route-delay97.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 3636,
+            "frames": 1524,
+            "checked_images": 288
+          }
+        },
+        {
+          "delay": 173,
+          "baseline": {
+            "delay": 173,
+            "log": "castle-route-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 4355,
+            "frames": 2637,
+            "checked_images": 495
+          },
+          "current": {
+            "delay": 173,
+            "log": "castle-route-delay173.jsonl",
+            "reason": "death",
+            "flag_get": false,
+            "max_x": 4355,
+            "frames": 2637,
+            "checked_images": 495
+          }
+        }
+      ]
+    }
+  }
+}

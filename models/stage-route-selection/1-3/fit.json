@@ -1,0 +1,493 @@
+{
+  "stage": "1-3",
+  "method": "demo-selection",
+  "train_delays": [
+    0,
+    11,
+    22,
+    33,
+    51,
+    73,
+    117,
+    161
+  ],
+  "limit": 640,
+  "cadence": 5,
+  "source_sha256": "d0726d7d8f598ec29656c0c68df4f12477b1cf3f98b7748a2b356cab052423fb",
+  "baseline": [
+    {
+      "delay": 0,
+      "reason": "flag_get",
+      "max_x": 2425
+    },
+    {
+      "delay": 11,
+      "reason": "flag_get",
+      "max_x": 2425
+    },
+    {
+      "delay": 22,
+      "reason": "flag_get",
+      "max_x": 2425
+    },
+    {
+      "delay": 33,
+      "reason": "death",
+      "max_x": 1488
+    },
+    {
+      "delay": 51,
+      "reason": "death",
+      "max_x": 1719
+    },
+    {
+      "delay": 73,
+      "reason": "death",
+      "max_x": 1488
+    },
+    {
+      "delay": 117,
+      "reason": "death",
+      "max_x": 1488
+    },
+    {
+      "delay": 161,
+      "reason": "death",
+      "max_x": 1488
+    }
+  ],
+  "trials": [
+    {
+      "origin": 0,
+      "demonstrations": [
+        0
+      ],
+      "model_sha256": "1c5abba909feb195f3cf63a8539be7bca1885cef12bf29f49956c2c45cf9feab",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 11,
+          "reason": "death",
+          "max_x": 1719
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 1720
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 1719
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1719
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 1720
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 1719
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        11
+      ],
+      "model_sha256": "543fc14745d3c5245938378b729188200ecf5d90d70c3486743a9cbb3170c88a",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 1488
+        },
+        {
+          "delay": 51,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1488
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 1488
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 1488
+        }
+      ]
+    },
+    {
+      "origin": 0,
+      "demonstrations": [
+        0,
+        22
+      ],
+      "model_sha256": "1112c1b0fc2d7ce2037b4d87490dcc18c6a68db7e2372c77c2e9f5df2578a4a8",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 11,
+          "reason": "death",
+          "max_x": 1719
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 1720
+        },
+        {
+          "delay": 51,
+          "reason": "death",
+          "max_x": 1719
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1719
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 1720
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 1719
+        }
+      ]
+    },
+    {
+      "origin": 11,
+      "demonstrations": [
+        0,
+        11,
+        22,
+        51
+      ],
+      "model_sha256": "1f41f2c010723fea95cfd99236d6ad32389ff9d6f4de13e9019666d54e34e44d",
+      "episodes": [
+        {
+          "delay": 0,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 11,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 22,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 33,
+          "reason": "death",
+          "max_x": 1488
+        },
+        {
+          "delay": 51,
+          "reason": "flag_get",
+          "max_x": 2425
+        },
+        {
+          "delay": 73,
+          "reason": "death",
+          "max_x": 1488
+        },
+        {
+          "delay": 117,
+          "reason": "death",
+          "max_x": 1488
+        },
+        {
+          "delay": 161,
+          "reason": "death",
+          "max_x": 1488
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "delay": 11,
+      "x": 2425,
+      "cleared": true,
+      "actions": [
+        [
+          "right_run",
+          5
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right",
+          4
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          6
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "no_op",
+          4
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          5
+        ],
+        [
+          "right_run",
+          6
+        ],
+        [
+          "right_run_jump",
+          4
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right",
+          4
+        ],
+        [
+          "left",
+          4
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          5
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          8
+        ],
+        [
+          "right",
+          4
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          5
+        ],
+        [
+          "right_run",
+          2
+        ],
+        [
+          "right_run_jump",
+          2
+        ],
+        [
+          "right_run",
+          6
+        ],
+        [
+          "right_run_jump",
+          6
+        ],
+        [
+          "right_run",
+          6
+        ],
+        [
+          "right_run_jump",
+          6
+        ],
+        [
+          "right_run",
+          3
+        ],
+        [
+          "right_run_jump",
+          7
+        ],
+        [
+          "right",
+          4
+        ],
+        [
+          "right_run_jump",
+          4
+        ],
+        [
+          "right_run",
+          4
+        ],
+        [
+          "right_run_jump",
+          4
+        ],
+        [
+          "right_run",
+          1
+        ],
+        [
+          "right_run_jump",
+          3
+        ],
+        [
+          "right_run",
+          1
+        ]
+      ],
+      "branches": 2577,
+      "nodes": 369,
+      "section": 0,
+      "decisions": 189,
+      "ending": "flag_get",
+      "transitions": []
+    }
+  ],
+  "model_sha256": "543fc14745d3c5245938378b729188200ecf5d90d70c3486743a9cbb3170c88a"
+}

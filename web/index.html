@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f5f0" />
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="/favicon.ico?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/mario-icon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>Mario Lab · 模拟控制台</title>
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <div class="brand">
+          <img class="brand-icon" src="/mario-icon-32.png" width="32" height="32" alt="" />
+          Mario
+          <span class="brand-light">Lab</span>
+        </div>
+        <nav aria-label="工作区">
+          <button class="tab active" id="gameTab" aria-pressed="true">模拟控制台</button>
+          <button class="tab" id="experimentTab" aria-pressed="false">实验流程</button>
+          <button class="tab" id="stagesTab" aria-pressed="false">关卡实验</button>
+          <button class="tab" id="trainTab" aria-pressed="false">训练监控</button>
+        </nav>
+        <select id="language" aria-label="界面语言">
+          <option value="zh-CN" lang="zh-CN">中文</option>
+          <option value="en" lang="en">English</option>
+        </select>
+        <div class="connection">
+          <i></i>
+          <span>本地工作区</span>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div id="notice" role="alert" hidden></div>
+      <section id="simulation">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">
+              <i></i>
+              <span id="worldLabel">NES</span>
+            </div>
+            <h1>模拟控制台</h1>
+          </div>
+          <div class="commands">
+            <button id="newRun" class="primary">＋ 新建模拟</button>
+          </div>
+        </div>
+        <div class="board">
+          <article class="panel viewer">
+            <div class="panel-head">
+              <h2>游戏画面</h2>
+              <span class="chip" id="sourceTag">回放</span>
+              <span class="right technical">
+                NES
+                <b>/</b>
+                RGB 256 × 240
+              </span>
+            </div>
+            <div class="replay-nav">
+              <div class="replay-pickers">
+                <label class="picker">
+                  回放关卡
+                  <select id="replayStage" aria-label="回放关卡"></select>
+                </label>
+                <label class="picker">
+                  本关回放
+                  <select id="episode" aria-label="本关回放"></select>
+                </label>
+              </div>
+              <button class="secondary" id="prevStage" disabled>上一关</button>
+              <button class="secondary" id="nextStage" disabled>下一关</button>
+              <label class="box-toggle">
+                <input id="winsOnly" type="checkbox" disabled />
+                仅播通关
+              </label>
+              <label class="box-toggle">
+                <input id="chainStages" type="checkbox" checked />
+                连续播关
+              </label>
+            </div>
+            <div class="screen">
+              <canvas id="screen" width="256" height="240" aria-label="当前模拟器 RGB 游戏画面"></canvas>
+              <div id="loading">正在读取游戏画面…</div>
+            </div>
+            <div class="transport">
+              <div class="transport-info">
+                <span id="frameTag" class="technical">FRAME —</span>
+                <span id="playStatus" role="status">读取回合</span>
+              </div>
+              <input id="timeline" type="range" min="0" max="0" value="0" aria-label="游戏步时间轴" />
+              <div class="controls">
+                <button id="play" class="play" disabled aria-label="播放">▶</button>
+                <button id="back" class="step" aria-label="上一步" title="上一步">◀│</button>
+                <button id="next" class="step" aria-label="下一步" title="下一步">│▶</button>
+                <select id="stepUnit" aria-label="步进单位">
+                  <option value="frame">逐帧</option>
+                  <option value="decision">逐决策</option>
+                </select>
+                <select id="speed" aria-label="播放速度">
+                  <option value=".5">0.5×</option>
+                  <option value="1" selected>1×</option>
+                  <option value="2">2×</option>
+                  <option value="4">4×</option>
+                </select>
+                <button id="soundToggle" class="secondary" type="button" aria-pressed="false">
+                  开启声音
+                </button>
+                <label class="box-toggle">
+                  <input type="checkbox" id="overlay" />
+                  检测框
+                </label>
+                <button id="stop" class="danger" hidden>结束模拟</button>
+              </div>
+            </div>
+          </article>
+          <article class="panel inspector">
+            <div class="panel-head">
+              <h2>决策检查器</h2>
+              <span id="decisionNo" class="right technical"># —</span>
+            </div>
+            <div class="inspect-body">
+              <div class="action-box">
+                <div>
+                  <small>当前动作</small>
+                  <strong id="choice">—</strong>
+                  <code id="actionCode">—</code>
+                </div>
+                <div id="keys" class="keys"></div>
+              </div>
+              <dl class="values decision-origin" id="decisionOrigin"></dl>
+              <div class="section-title">
+                <h3>候选动作</h3>
+                <span id="scoreKind">模型分数</span>
+              </div>
+              <div id="candidates"></div>
+              <div class="section-title lined">
+                <h3 id="stateTitle">决策观测</h3>
+                <span id="perceptionName">—</span>
+              </div>
+              <dl class="values" id="state"></dl>
+              <details id="rewardPanel" hidden>
+                <summary>
+                  按键奖励
+                  <strong id="rewardTotal"></strong>
+                </summary>
+                <p id="rewardContext"></p>
+                <table aria-label="七项奖励明细">
+                  <thead>
+                    <tr>
+                      <th>维度</th>
+                      <th>每个游戏步的规则</th>
+                      <th>贡献</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>推进</td>
+                      <td>最远 X 每增加 1 像素 +1，单步新增超过 5 像素记 0</td>
+                      <td data-reward="progress"></td>
+                    </tr>
+                    <tr>
+                      <td>时间</td>
+                      <td>倒计时每减少 1 记 −1</td>
+                      <td data-reward="time"></td>
+                    </tr>
+                    <tr>
+                      <td>得分</td>
+                      <td>新增游戏分数 ÷ 100</td>
+                      <td data-reward="score"></td>
+                    </tr>
+                    <tr>
+                      <td>金币</td>
+                      <td>每枚 +5</td>
+                      <td data-reward="coins"></td>
+                    </tr>
+                    <tr>
+                      <td>变身</td>
+                      <td>每升一级 +5，每降一级 −5</td>
+                      <td data-reward="powerup"></td>
+                    </tr>
+                    <tr>
+                      <td>通关</td>
+                      <td>本关首次通关 +50</td>
+                      <td data-reward="completion"></td>
+                    </tr>
+                    <tr>
+                      <td>死亡</td>
+                      <td>濒死或死亡 −25</td>
+                      <td data-reward="death"></td>
+                    </tr>
+                  </tbody>
+                  <tfoot>
+                    <tr>
+                      <td colspan="2">裁剪前合计</td>
+                      <td id="rewardRaw"></td>
+                    </tr>
+                    <tr>
+                      <td colspan="2">逐步裁剪调整（每步 −15 至 +15）</td>
+                      <td id="rewardClipping"></td>
+                    </tr>
+                    <tr>
+                      <td colspan="2">计入回合的奖励</td>
+                      <td id="rewardCredited"></td>
+                    </tr>
+                  </tfoot>
+                </table>
+              </details>
+              <details>
+                <summary>原始决策参数</summary>
+                <pre id="raw"></pre>
+              </details>
+            </div>
+          </article>
+        </div>
+        <div class="metrics" id="gameMetrics"></div>
+        <div class="panel history">
+          <div class="panel-head">
+            <h2>决策轨迹</h2>
+            <span class="right subtle">选择一行定位画面</span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>决策编号</th>
+                  <th>游戏步</th>
+                  <th>世界坐标 X</th>
+                  <th>执行动作</th>
+                  <th>按键奖励</th>
+                  <th>感知耗时</th>
+                  <th>决策耗时</th>
+                </tr>
+              </thead>
+              <tbody id="history"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section id="experiments" hidden>
+        <div class="page-head">
+          <div>
+            <h1>实验流程</h1>
+            <p>从基线对局、策略训练到独立开局评测，逐阶段查看记录。</p>
+          </div>
+          <button class="secondary" id="openJobs">查看任务进度</button>
+        </div>
+        <div class="experiment-layout">
+          <nav id="phaseNav" class="panel" aria-label="实验阶段"></nav>
+          <div class="phase-report">
+            <h2 id="phaseTitle" tabindex="-1"></h2>
+            <p id="phaseMethod"></p>
+            <div id="phaseStatus" role="status"></div>
+            <div id="phaseContent" hidden>
+              <div id="phaseMetrics" class="metrics"></div>
+              <section id="phaseCompare" class="panel" hidden>
+                <div class="panel-head"><h3>通关率对照</h3></div>
+                <div id="phaseBars"></div>
+              </section>
+              <section class="panel">
+                <div class="phase-tools">
+                  <label class="picker">
+                    记录类型
+                    <select id="phaseTable"></select>
+                  </label>
+                  <label id="phaseStageLabel" class="picker">
+                    筛选关卡
+                    <select id="phaseStage"></select>
+                  </label>
+                </div>
+                <div class="table-scroll">
+                  <table>
+                    <thead id="phaseHead"></thead>
+                    <tbody id="phaseBody"></tbody>
+                  </table>
+                </div>
+                <div class="phase-pages">
+                  <span id="phaseCount" aria-live="polite"></span>
+                  <button id="phasePrev" class="secondary">上一页</button>
+                  <button id="phaseNext" class="secondary">下一页</button>
+                </div>
+              </section>
+              <details class="phase-files">
+                <summary>数据来源</summary>
+                <ul id="phaseSources"></ul>
+              </details>
+            </div>
+          </div>
+        </div>
+        <details id="jobPanel" class="panel activity-panel">
+          <summary>训练与评测任务记录</summary>
+          <p id="jobStatus" role="status"></p>
+          <div id="jobData" hidden>
+            <label class="picker">
+              选择任务
+              <select id="jobPicker"></select>
+            </label>
+            <p id="jobArgs"></p>
+            <p id="jobState"></p>
+            <h3>最近进度（最多 100 条）</h3>
+            <ol id="jobEvents"></ol>
+          </div>
+        </details>
+      </section>
+      <section id="stages" hidden>
+        <div class="page-head">
+          <div><h1>关卡实验</h1></div>
+          <div class="commands">
+            <label class="picker" id="visualDelayPicker" hidden>
+              视觉开局等待
+              <select id="visualDelay" aria-label="视觉开局等待"></select>
+            </label>
+            <label class="picker">
+              筛选世界
+              <select id="stageWorld" aria-label="筛选世界"></select>
+            </label>
+          </div>
+        </div>
+        <div class="metrics" id="stageMetrics"></div>
+        <section class="panel stage-browser" aria-labelledby="stageMapTitle">
+          <div class="panel-head">
+            <h2 id="stageMapTitle">关卡导航</h2>
+            <span class="right" id="mapLegend"></span>
+          </div>
+          <div id="stageMap"></div>
+        </section>
+        <article class="panel">
+          <div class="panel-head"><h2>逐关训练与验证</h2></div>
+          <details class="metric-guide">
+            <summary>指标说明</summary>
+            <p class="stage-note">
+              策略使用 RAM 观测训练，每关用两个保留开局评估。视觉回合使用全关卡 YOLO 和同一策略，RGB
+              校正额外识别角色精灵和地形图块。路线模仿使用通关示范，在所选独立开局运行。点击结局可回放。检测
+              P / R 为置信度 0.35、IoU 0.5 下的精确率和召回率。
+            </p>
+          </details>
+          <p class="stage-note" id="visionSummary" aria-live="polite" hidden></p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>关卡</th>
+                  <th>策略训练回合</th>
+                  <th>训练 / 验证图像</th>
+                  <th>检测 P / R</th>
+                  <th>RAM 通关次数</th>
+                  <th>原版 YOLO</th>
+                  <th id="geometryCol" hidden>YOLO + RGB 校正</th>
+                  <th id="routeCol" hidden>路线模仿</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="stageRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+      <section id="training" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">
+              <i></i>
+              YOLO · 目标检测
+            </div>
+            <h1>训练监控</h1>
+          </div>
+          <div class="commands">
+            <label class="picker">
+              YOLO 训练记录
+              <select id="trainRun" aria-label="训练记录"></select>
+            </label>
+            <button id="refresh" class="secondary">刷新数据</button>
+          </div>
+        </div>
+        <nav class="training-links" aria-label="训练页内导航">
+          <a id="batchLink" href="#batchPanel" hidden>批次观测</a>
+          <a href="#trainingCharts">训练曲线</a>
+          <a href="#trainingParams">超参数</a>
+        </nav>
+        <div class="metrics train-metrics" id="trainMetrics"></div>
+        <div id="batchExample" class="batch-example" hidden>
+          <span>这份记录按轮次汇总指标。</span>
+          <button id="openBatchExample" class="secondary">查看逐批训练示例</button>
+        </div>
+        <article class="panel batch-panel" id="batchPanel" hidden>
+          <div class="panel-head">
+            <h2>批次观测</h2>
+            <span class="right technical" id="batchLocation"></span>
+          </div>
+          <div class="inspect-body">
+            <div class="batch-nav">
+              <label for="batchSeek">
+                训练批次
+                <strong id="batchNumber"></strong>
+              </label>
+              <input id="batchSeek" type="range" min="1" max="1" value="1" aria-label="训练批次时间轴" />
+              <button id="batchFollow" class="secondary">跟随最新</button>
+            </div>
+            <dl id="batchValues" class="batch-values values"></dl>
+            <details>
+              <summary>优化器参数组</summary>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>参数组</th>
+                      <th>学习率</th>
+                      <th>权重衰减</th>
+                      <th>动量 / β₁</th>
+                      <th>β₂</th>
+                    </tr>
+                  </thead>
+                  <tbody id="batchGroups"></tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+        </article>
+        <div class="charts" id="trainingCharts">
+          <article class="panel">
+            <div class="panel-head">
+              <h2>损失曲线</h2>
+              <select class="right" id="loss" aria-label="损失类型">
+                <option value="box_loss">边界框损失</option>
+                <option value="cls_loss">分类损失</option>
+                <option value="dfl_loss">分布焦点损失</option>
+              </select>
+            </div>
+            <div class="plot">
+              <div class="legend">
+                <span>训练集</span>
+                <span>验证集</span>
+              </div>
+              <canvas id="lossChart" aria-label="所选损失的训练和验证曲线"></canvas>
+            </div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h2>验证表现</h2>
+              <span class="right technical">mAP</span>
+            </div>
+            <div class="plot">
+              <div class="legend">
+                <span>mAP50</span>
+                <span>mAP50-95</span>
+              </div>
+              <canvas id="mapChart" aria-label="逐轮验证 mAP 曲线"></canvas>
+            </div>
+          </article>
+        </div>
+        <div class="train-bottom">
+          <article class="panel">
+            <div class="panel-head">
+              <h2>逐轮指标</h2>
+              <span class="right subtle" id="updateTime"></span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Epoch</th>
+                    <th>Box loss</th>
+                    <th>Precision</th>
+                    <th>Recall</th>
+                    <th>mAP50</th>
+                    <th>学习率 pg0</th>
+                  </tr>
+                </thead>
+                <tbody id="epochs"></tbody>
+              </table>
+            </div>
+            <details class="padded">
+              <summary>所选轮次全部指标</summary>
+              <pre id="epochRaw"></pre>
+            </details>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h2 id="trainingParams">训练超参数</h2>
+              <span class="right technical">args.yaml</span>
+            </div>
+            <div class="inspect-body">
+              <dl id="trainParams" class="values"></dl>
+              <details>
+                <summary>查看完整训练配置</summary>
+                <pre id="paramsRaw"></pre>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <dialog id="stageDetail">
+      <div class="dialog-head">
+        <h2 id="stageDetailTitle"></h2>
+        <button id="closeStageDetail" type="button" aria-label="关闭">×</button>
+      </div>
+      <section id="initialStudy" hidden>
+        <h3>初始策略从哪里来</h3>
+        <p id="initialSummary"></p>
+        <details id="initialDetails">
+          <summary id="initialToggle">查看首轮候选</summary>
+          <p>先比通关局数，再比较差一局的最远 X，最后比较各局最远 X 之和。同分时按试验顺序选择。</p>
+          <div class="table-scroll">
+            <table aria-label="初始策略候选排名">
+              <thead>
+                <tr>
+                  <th>策略与参数</th>
+                  <th>通关局数</th>
+                  <th>较差开局 X</th>
+                  <th>X 之和</th>
+                </tr>
+              </thead>
+              <tbody id="initialRows"></tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+      <section id="selectionStudy" hidden>
+        <h3>跨开局示范筛选</h3>
+        <p class="stage-note" id="selectionSummary"></p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>独立开局</th>
+                <th id="selectionBaseline">筛选前</th>
+                <th>当前策略</th>
+              </tr>
+            </thead>
+            <tbody id="selectionRows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="routeStudy" hidden>
+        <h3>路线搜索与原始回放</h3>
+        <p class="stage-note" id="routeSummary"></p>
+        <div class="table-scroll" id="routeResults">
+          <table>
+            <thead>
+              <tr>
+                <th>开局</th>
+                <th>回放结果</th>
+              </tr>
+            </thead>
+            <tbody id="routeRows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="castleStudy" hidden>
+        <h3>终点城堡路线实验</h3>
+        <p class="stage-note" id="castleSummary"></p>
+        <details>
+          <summary>路线训练与匹配参数</summary>
+          <dl class="values" id="castleFit"></dl>
+        </details>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>开局</th>
+                <th>逐关策略</th>
+                <th>路线模仿</th>
+                <th>最远房间</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="castleRows"></tbody>
+          </table>
+        </div>
+      </section>
+      <h3>逐关规则控制器的最终参数</h3>
+      <dl class="values" id="fitValues"></dl>
+      <h3>RAM 保留开局</h3>
+      <dl class="values" id="stageOutcomes"></dl>
+      <details>
+        <summary>完整策略参数</summary>
+        <pre id="stageParams"></pre>
+      </details>
+    </dialog>
+    <dialog id="dialog">
+      <form id="runForm">
+        <div class="dialog-head">
+          <h2>新建实时模拟</h2>
+          <button id="closeDialog" type="button" aria-label="关闭">×</button>
+        </div>
+        <div class="form-grid">
+          <label>
+            游戏关卡
+            <select name="stage" id="runStage" required></select>
+          </label>
+          <label>
+            感知来源
+            <select name="perception">
+              <option value="yolo">YOLO · 关卡默认</option>
+              <option value="joint">YOLO · 全关卡模型</option>
+              <option value="geometry">YOLO + RGB 几何校正</option>
+              <option value="legacy">YOLO · 1-1 原模型</option>
+              <option value="ram">模拟器 RAM</option>
+            </select>
+          </label>
+          <label>
+            决策策略
+            <select name="policy">
+              <option value="trained">逐关训练策略</option>
+              <option value="route" hidden disabled>逐关路线模仿</option>
+              <option value="castle" hidden disabled>终点城堡路线模仿</option>
+              <option value="laya">本地 Laya</option>
+              <option value="rules">规则</option>
+              <option value="random">随机</option>
+            </select>
+          </label>
+          <label>
+            候选模式
+            <select name="mode">
+              <option value="filtered">按观测状态过滤</option>
+              <option value="all">全部动作</option>
+            </select>
+          </label>
+          <label>
+            决策设备
+            <select name="device">
+              <option>cpu</option>
+              <option>mps</option>
+            </select>
+          </label>
+          <label>
+            每次按键步数
+            <input name="cadence" type="number" min="1" max="30" value="5" required />
+          </label>
+          <label>
+            决策上限
+            <input name="limit" type="number" min="1" max="2000" value="500" required />
+          </label>
+          <label>
+            开局等待步数
+            <input name="delay" type="number" min="0" max="12000" value="0" required />
+          </label>
+          <label>
+            随机种子
+            <input name="seed" type="number" min="0" max="4294967295" value="0" required />
+          </label>
+        </div>
+        <button class="primary start" type="submit">▶ 启动模拟</button>
+      </form>
+    </dialog>
+  </body>
+</html>
